@@ -1,0 +1,3600 @@
+[
+  {
+    "code": "11.01",
+    "nama": "KABUPATEN ACEH SELATAN",
+    "ibukota": "Tapak Tuan",
+    "lat": 3.2548016392931354,
+    "lng": 97.17411233973566
+  },
+  {
+    "code": "11.02",
+    "nama": "KABUPATEN ACEH TENGGARA",
+    "ibukota": "Kutacane",
+    "lat": 3.473359853097982,
+    "lng": 97.81924348302599
+  },
+  {
+    "code": "11.03",
+    "nama": "KABUPATEN ACEH TIMUR",
+    "ibukota": "Idi Rayeuk",
+    "lat": 4.932736888548549,
+    "lng": 97.7838443591112
+  },
+  {
+    "code": "11.04",
+    "nama": "KABUPATEN ACEH TENGAH",
+    "ibukota": "Takengon",
+    "lat": 4.622057187598997,
+    "lng": 96.84566791108571
+  },
+  {
+    "code": "11.05",
+    "nama": "KABUPATEN ACEH BARAT",
+    "ibukota": "Meulaboh",
+    "lat": 4.15301021563362,
+    "lng": 96.1314406676852
+  },
+  {
+    "code": "11.06",
+    "nama": "KABUPATEN ACEH BESAR",
+    "ibukota": "Kota Jantho",
+    "lat": 5.2973395526628515,
+    "lng": 95.61087103885502
+  },
+  {
+    "code": "11.07",
+    "nama": "KABUPATEN PIDIE",
+    "ibukota": "Sigli",
+    "lat": 5.367600459124008,
+    "lng": 95.95788011001953
+  },
+  {
+    "code": "11.08",
+    "nama": "KABUPATEN ACEH UTARA",
+    "ibukota": "Lhoksukon",
+    "lat": 5.07571569194339,
+    "lng": 97.30262386768965
+  },
+  {
+    "code": "11.09",
+    "nama": "KABUPATEN SIMEULUE",
+    "ibukota": "Sinabang",
+    "lat": 2.4614125527223116,
+    "lng": 96.38037739836625
+  },
+  {
+    "code": "11.10",
+    "nama": "KABUPATEN ACEH SINGKIL",
+    "ibukota": "Singkil",
+    "lat": 2.2710939677616295,
+    "lng": 97.81532536767888
+  },
+  {
+    "code": "11.11",
+    "nama": "KABUPATEN BIREUEN",
+    "ibukota": "Bireuen",
+    "lat": 5.207564894628741,
+    "lng": 96.72640339652622
+  },
+  {
+    "code": "11.12",
+    "nama": "KABUPATEN ACEH BARAT DAYA",
+    "ibukota": "Blangpidie",
+    "lat": 3.7391033250335153,
+    "lng": 96.85150507428492
+  },
+  {
+    "code": "11.13",
+    "nama": "KABUPATEN GAYO LUES",
+    "ibukota": "Blang Kejeren",
+    "lat": 3.993465184564387,
+    "lng": 97.32450169161383
+  },
+  {
+    "code": "11.14",
+    "nama": "KABUPATEN ACEH JAYA",
+    "ibukota": "Calang",
+    "lat": 4.624131830287506,
+    "lng": 95.61681174202448
+  },
+  {
+    "code": "11.15",
+    "nama": "KABUPATEN NAGAN RAYA",
+    "ibukota": "Suka Makmue",
+    "lat": 4.169426810266828,
+    "lng": 96.32437393884945
+  },
+  {
+    "code": "11.16",
+    "nama": "KABUPATEN ACEH TAMIANG",
+    "ibukota": "Karang Baru",
+    "lat": 4.301275755472272,
+    "lng": 98.04571548117825
+  },
+  {
+    "code": "11.17",
+    "nama": "KABUPATEN BENER MERIAH",
+    "ibukota": "Simpang Tiga Redelong",
+    "lat": 4.702762114549044,
+    "lng": 96.86195266768776
+  },
+  {
+    "code": "11.18",
+    "nama": "KABUPATEN PIDIE JAYA",
+    "ibukota": "Meureudu",
+    "lat": 5.2288994377471605,
+    "lng": 96.24475688303401
+  },
+  {
+    "code": "11.71",
+    "nama": "KOTA BANDA ACEH",
+    "ibukota": "Banda Aceh",
+    "lat": 5.550049859538454,
+    "lng": 95.31782669652819
+  },
+  {
+    "code": "11.72",
+    "nama": "KOTA SABANG",
+    "ibukota": "Sabang",
+    "lat": 5.892656382959924,
+    "lng": 95.32111719653021
+  },
+  {
+    "code": "11.73",
+    "nama": "KOTA LHOKSEUMAWE",
+    "ibukota": "Lhokseumawe",
+    "lat": 5.179363622042538,
+    "lng": 97.14894011186956
+  },
+  {
+    "code": "11.74",
+    "nama": "KOTA LANGSA",
+    "ibukota": "Langsa",
+    "lat": 4.46948210581997,
+    "lng": 97.96644605234316
+  },
+  {
+    "code": "11.75",
+    "nama": "KOTA SUBULUSSALAM",
+    "ibukota": "Subulussalam",
+    "lat": 2.6707917619957486,
+    "lng": 97.99301166767994
+  },
+  {
+    "code": "12.01",
+    "nama": "KABUPATEN TAPANULI TENGAH",
+    "ibukota": "Pandan",
+    "lat": 1.684690341229827,
+    "lng": 98.82771720471466
+  },
+  {
+    "code": "12.02",
+    "nama": "KABUPATEN TAPANULI UTARA",
+    "ibukota": "Tarutung",
+    "lat": 2.0218496600101576,
+    "lng": 98.96179136764661
+  },
+  {
+    "code": "12.03",
+    "nama": "KABUPATEN TAPANULI SELATAN",
+    "ibukota": "Sipirok",
+    "lat": 1.519661925116435,
+    "lng": 99.30284312257872
+  },
+  {
+    "code": "12.04",
+    "nama": "KABUPATEN NIAS",
+    "ibukota": "Gido",
+    "lat": 1.2417545046363359,
+    "lng": 97.64991802740695
+  },
+  {
+    "code": "12.05",
+    "nama": "KABUPATEN LANGKAT",
+    "ibukota": "Stabat",
+    "lat": 3.7426864805785707,
+    "lng": 98.44753521807361
+  },
+  {
+    "code": "12.06",
+    "nama": "KABUPATEN KARO",
+    "ibukota": "Kabanjahe",
+    "lat": 3.110679693532461,
+    "lng": 98.5013348785831
+  },
+  {
+    "code": "12.07",
+    "nama": "KABUPATEN DELI SERDANG",
+    "ibukota": "Lubuk Pakam",
+    "lat": 3.550718941711028,
+    "lng": 98.86644224023665
+  },
+  {
+    "code": "12.08",
+    "nama": "KABUPATEN SIMALUNGUN",
+    "ibukota": "Raya",
+    "lat": 2.9653486091382972,
+    "lng": 98.86209969919715
+  },
+  {
+    "code": "12.09",
+    "nama": "KABUPATEN ASAHAN",
+    "ibukota": "Kisaran",
+    "lat": 2.9881057835467244,
+    "lng": 99.61283578690154
+  },
+  {
+    "code": "12.10",
+    "nama": "KABUPATEN LABUHANBATU",
+    "ibukota": "Rantau Prapat",
+    "lat": 2.070089999362207,
+    "lng": 99.85708629199812
+  },
+  {
+    "code": "12.11",
+    "nama": "KABUPATEN DAIRI",
+    "ibukota": "Sidikalang",
+    "lat": 2.7479672571598934,
+    "lng": 98.31396934594967
+  },
+  {
+    "code": "12.12",
+    "nama": "KABUPATEN TOBA",
+    "ibukota": "Balige",
+    "lat": 2.3318009358602985,
+    "lng": 99.05102147349844
+  },
+  {
+    "code": "12.13",
+    "nama": "KABUPATEN MANDAILING NATAL",
+    "ibukota": "Panyabungan",
+    "lat": 0.7967262645602773,
+    "lng": 99.57880901075687
+  },
+  {
+    "code": "12.14",
+    "nama": "KABUPATEN NIAS SELATAN",
+    "ibukota": "Teluk Dalam",
+    "lat": 0.5833773193046318,
+    "lng": 97.7778846860258
+  },
+  {
+    "code": "12.15",
+    "nama": "KABUPATEN PAKPAK BHARAT",
+    "ibukota": "Salak",
+    "lat": 2.541054180498141,
+    "lng": 98.32258850116699
+  },
+  {
+    "code": "12.16",
+    "nama": "KABUPATEN HUMBANG HASUNDUTAN",
+    "ibukota": "Dolok Sanggul",
+    "lat": 2.250279290484845,
+    "lng": 98.79045401025103
+  },
+  {
+    "code": "12.17",
+    "nama": "KABUPATEN SAMOSIR",
+    "ibukota": "Pangururan",
+    "lat": 2.5598708852610876,
+    "lng": 98.7223886458626
+  },
+  {
+    "code": "12.18",
+    "nama": "KABUPATEN SERDANG BEDAGAI",
+    "ibukota": "Sei Rampah",
+    "lat": 3.4912650864166386,
+    "lng": 99.12592027625313
+  },
+  {
+    "code": "12.19",
+    "nama": "KABUPATEN BATU BARA",
+    "ibukota": "Limapuluh",
+    "lat": 3.1717751880433394,
+    "lng": 99.4209807063729
+  },
+  {
+    "code": "12.20",
+    "nama": "KABUPATEN PADANG LAWAS UTARA",
+    "ibukota": "Gunung Tua",
+    "lat": 1.4945493942995707,
+    "lng": 99.61970881122626
+  },
+  {
+    "code": "12.21",
+    "nama": "KABUPATEN PADANG LAWAS",
+    "ibukota": "Sibuhuan",
+    "lat": 1.0555897761779505,
+    "lng": 99.77552008687299
+  },
+  {
+    "code": "12.22",
+    "nama": "KABUPATEN LABUHANBATU SELATAN",
+    "ibukota": "Pinang",
+    "lat": 1.8682211662701844,
+    "lng": 100.04114555938138
+  },
+  {
+    "code": "12.23",
+    "nama": "KABUPATEN LABUHANBATU UTARA",
+    "ibukota": "Aek Kanopan",
+    "lat": 2.5628487863896083,
+    "lng": 99.65806864456648
+  },
+  {
+    "code": "12.24",
+    "nama": "KABUPATEN NIAS UTARA",
+    "ibukota": "Lotu",
+    "lat": 1.389322425641782,
+    "lng": 97.38136186409508
+  },
+  {
+    "code": "12.25",
+    "nama": "KABUPATEN NIAS BARAT",
+    "ibukota": "Lahomi",
+    "lat": 0.9989625537417939,
+    "lng": 97.49525171290033
+  },
+  {
+    "code": "12.71",
+    "nama": "KOTA MEDAN",
+    "ibukota": "Medan",
+    "lat": 3.5902455275064686,
+    "lng": 98.67497243281954
+  },
+  {
+    "code": "12.72",
+    "nama": "KOTA PEMATANGSIANTAR",
+    "ibukota": "Pematangsiantar",
+    "lat": 2.956496281855757,
+    "lng": 99.06182098647018
+  },
+  {
+    "code": "12.73",
+    "nama": "KOTA SIBOLGA",
+    "ibukota": "Sibolga",
+    "lat": 1.7460206351072023,
+    "lng": 98.77558765380772
+  },
+  {
+    "code": "12.74",
+    "nama": "KOTA TANJUNGBALAI",
+    "ibukota": "Tanjungbalai",
+    "lat": 2.9477544593720797,
+    "lng": 99.76671856261935
+  },
+  {
+    "code": "12.75",
+    "nama": "KOTA BINJAI",
+    "ibukota": "Binjai",
+    "lat": 3.6029774611853127,
+    "lng": 98.48318146773616
+  },
+  {
+    "code": "12.76",
+    "nama": "KOTA TEBING TINGGI",
+    "ibukota": "Tebing Tinggi",
+    "lat": 3.3275651079027178,
+    "lng": 99.16631751787298
+  },
+  {
+    "code": "12.77",
+    "nama": "KOTA PADANGSIDIMPUAN",
+    "ibukota": "Padangsidimpuan",
+    "lat": 1.3776451726865724,
+    "lng": 99.27144601728223
+  },
+  {
+    "code": "12.78",
+    "nama": "KOTA GUNUNGSITOLI",
+    "ibukota": "Gunungsitoli",
+    "lat": 1.2826405556021396,
+    "lng": 97.61346302920929
+  },
+  {
+    "code": "13.01",
+    "nama": "KABUPATEN PESISIR SELATAN",
+    "ibukota": "Painan",
+    "lat": -1.3480157543827396,
+    "lng": 100.57771703088352
+  },
+  {
+    "code": "13.02",
+    "nama": "KABUPATEN SOLOK",
+    "ibukota": "Arosuka",
+    "lat": -0.9515709623485049,
+    "lng": 100.621363864246
+  },
+  {
+    "code": "13.03",
+    "nama": "KABUPATEN SIJUNJUNG",
+    "ibukota": "Muaro Sijunjung",
+    "lat": -0.6657814625085021,
+    "lng": 100.94461003602282
+  },
+  {
+    "code": "13.04",
+    "nama": "KABUPATEN TANAH DATAR",
+    "ibukota": "Batusangkar",
+    "lat": -0.47436500293745626,
+    "lng": 100.62341833230498
+  },
+  {
+    "code": "13.05",
+    "nama": "KABUPATEN PADANG PARIAMAN",
+    "ibukota": "Parit Malintang",
+    "lat": -0.6209981455774217,
+    "lng": 100.30654186745963
+  },
+  {
+    "code": "13.06",
+    "nama": "KABUPATEN AGAM",
+    "ibukota": "Lubuk Basung",
+    "lat": -0.3151932364711986,
+    "lng": 100.02965550313753
+  },
+  {
+    "code": "13.07",
+    "nama": "KABUPATEN LIMA PULUH KOTA",
+    "ibukota": "Sarilamak",
+    "lat": -0.1523939738781051,
+    "lng": 100.66073826825613
+  },
+  {
+    "code": "13.08",
+    "nama": "KABUPATEN PASAMAN",
+    "ibukota": "Lubuk Sikaping",
+    "lat": 0.14039088869184965,
+    "lng": 100.16698745256477
+  },
+  {
+    "code": "13.09",
+    "nama": "KABUPATEN KEPULAUAN MENTAWAI",
+    "ibukota": "Tuapejat",
+    "lat": -2.054155901765037,
+    "lng": 99.58047028483205
+  },
+  {
+    "code": "13.10",
+    "nama": "KABUPATEN DHARMASRAYA",
+    "ibukota": "Pulau Punjung",
+    "lat": -0.9529856017421708,
+    "lng": 101.4941127505854
+  },
+  {
+    "code": "13.11",
+    "nama": "KABUPATEN SOLOK SELATAN",
+    "ibukota": "Padang Aro",
+    "lat": -1.55622109073616,
+    "lng": 101.23950314232809
+  },
+  {
+    "code": "13.12",
+    "nama": "KABUPATEN PASAMAN BARAT",
+    "ibukota": "Simpang Ampek",
+    "lat": 0.11037800042690936,
+    "lng": 99.82778738745613
+  },
+  {
+    "code": "13.71",
+    "nama": "KOTA PADANG",
+    "ibukota": "Padang",
+    "lat": -0.8758770365307109,
+    "lng": 100.38728839371491
+  },
+  {
+    "code": "13.72",
+    "nama": "KOTA SOLOK",
+    "ibukota": "Solok",
+    "lat": -0.7994814749336137,
+    "lng": 100.65278211152693
+  },
+  {
+    "code": "13.73",
+    "nama": "KOTA SAWAHLUNTO",
+    "ibukota": "Sawahlunto",
+    "lat": -0.6750372451200484,
+    "lng": 100.76750125689844
+  },
+  {
+    "code": "13.74",
+    "nama": "KOTA PADANG PANJANG",
+    "ibukota": "Padangpanjang",
+    "lat": -0.4621189750496027,
+    "lng": 100.39039860910817
+  },
+  {
+    "code": "13.75",
+    "nama": "KOTA BUKITTINGGI",
+    "ibukota": "Bukittinggi",
+    "lat": -0.2854652709845979,
+    "lng": 100.36780701021121
+  },
+  {
+    "code": "13.76",
+    "nama": "KOTA PAYAKUMBUH",
+    "ibukota": "Payakumbuh",
+    "lat": -0.22251750962688782,
+    "lng": 100.63197810693005
+  },
+  {
+    "code": "13.77",
+    "nama": "KOTA PARIAMAN",
+    "ibukota": "Pariaman",
+    "lat": -0.6289899582270029,
+    "lng": 100.1377134437062
+  },
+  {
+    "code": "14.01",
+    "nama": "KABUPATEN KAMPAR",
+    "ibukota": "Bangkinang",
+    "lat": 0.3138917999795952,
+    "lng": 101.01798894984739
+  },
+  {
+    "code": "14.02",
+    "nama": "KABUPATEN INDRAGIRI HULU",
+    "ibukota": "Rengat",
+    "lat": -0.39300278228698865,
+    "lng": 102.43757196516648
+  },
+  {
+    "code": "14.03",
+    "nama": "KABUPATEN BENGKALIS",
+    "ibukota": "Bengkalis",
+    "lat": 1.4731922402874156,
+    "lng": 102.11333539019962
+  },
+  {
+    "code": "14.04",
+    "nama": "KABUPATEN INDRAGIRI HILIR",
+    "ibukota": "Tembilahan",
+    "lat": -0.3151906894045306,
+    "lng": 103.15785004555477
+  },
+  {
+    "code": "14.05",
+    "nama": "KABUPATEN PELALAWAN",
+    "ibukota": "Pangkalan Kerinci",
+    "lat": 0.38378706324101214,
+    "lng": 101.8419575583448
+  },
+  {
+    "code": "14.06",
+    "nama": "KABUPATEN ROKAN HULU",
+    "ibukota": "Pasir Pengaraian",
+    "lat": 0.8997093117054642,
+    "lng": 100.30741018024709
+  },
+  {
+    "code": "14.07",
+    "nama": "KABUPATEN ROKAN HILIR",
+    "ibukota": "Bagansiapiapi",
+    "lat": 2.0994939613474934,
+    "lng": 100.81765082131788
+  },
+  {
+    "code": "14.08",
+    "nama": "KABUPATEN SIAK",
+    "ibukota": "Siak Sri Indrapura",
+    "lat": 0.8045392202011306,
+    "lng": 102.02031850446771
+  },
+  {
+    "code": "14.09",
+    "nama": "KABUPATEN KUANTAN SINGINGI",
+    "ibukota": "Taluk Kuantan",
+    "lat": -0.5053008502336358,
+    "lng": 101.53807726174774
+  },
+  {
+    "code": "14.10",
+    "nama": "KABUPATEN KEPULAUAN MERANTI",
+    "ibukota": "Selatpanjang",
+    "lat": 1.0007034465615983,
+    "lng": 102.72568179719613
+  },
+  {
+    "code": "14.71",
+    "nama": "KOTA PEKANBARU",
+    "ibukota": "Pekanbaru",
+    "lat": 0.5134188210148788,
+    "lng": 101.44702176089957
+  },
+  {
+    "code": "14.72",
+    "nama": "KOTA DUMAI",
+    "ibukota": "Dumai",
+    "lat": 1.605410676514873,
+    "lng": 101.39165976395793
+  },
+  {
+    "code": "15.01",
+    "nama": "KABUPATEN KERINCI",
+    "ibukota": "Siulak",
+    "lat": -2.057362540443507,
+    "lng": 101.3884655651427
+  },
+  {
+    "code": "15.02",
+    "nama": "KABUPATEN MERANGIN",
+    "ibukota": "Bangko",
+    "lat": -2.060060712192705,
+    "lng": 102.27432945279186
+  },
+  {
+    "code": "15.03",
+    "nama": "KABUPATEN SAROLANGUN",
+    "ibukota": "Sarolangun",
+    "lat": -2.3132156092521274,
+    "lng": 102.75041232450403
+  },
+  {
+    "code": "15.04",
+    "nama": "KABUPATEN BATANGHARI",
+    "ibukota": "Muara Bulian",
+    "lat": -1.6936093136328045,
+    "lng": 103.27299563039578
+  },
+  {
+    "code": "15.05",
+    "nama": "KABUPATEN MUARO JAMBI",
+    "ibukota": "Sengeti",
+    "lat": -1.4482512111723946,
+    "lng": 103.51549566092164
+  },
+  {
+    "code": "15.06",
+    "nama": "KABUPATEN TANJUNG JABUNG BARAT",
+    "ibukota": "Kuala Tungkal",
+    "lat": -0.8267010584857123,
+    "lng": 103.46121376201233
+  },
+  {
+    "code": "15.07",
+    "nama": "KABUPATEN TANJUNG JABUNG TIMUR",
+    "ibukota": "Muara Sabak",
+    "lat": -1.2062288175283662,
+    "lng": 103.79042841792285
+  },
+  {
+    "code": "15.08",
+    "nama": "KABUPATEN BUNGO",
+    "ibukota": "Muara Bungo",
+    "lat": -1.5163157015353335,
+    "lng": 102.11868862402379
+  },
+  {
+    "code": "15.09",
+    "nama": "KABUPATEN TEBO",
+    "ibukota": "Muara Tebo",
+    "lat": -1.4662159218571826,
+    "lng": 102.35827578475197
+  },
+  {
+    "code": "15.71",
+    "nama": "KOTA JAMBI",
+    "ibukota": "Jambi",
+    "lat": -1.6305013396917745,
+    "lng": 103.60727024612254
+  },
+  {
+    "code": "15.72",
+    "nama": "KOTA SUNGAI PENUH",
+    "ibukota": "Sungaipenuh",
+    "lat": -2.070909819809651,
+    "lng": 101.39607811491697
+  },
+  {
+    "code": "16.01",
+    "nama": "KABUPATEN OGAN KOMERING ULU",
+    "ibukota": "Baturaja",
+    "lat": -4.165710009351137,
+    "lng": 104.19777124067642
+  },
+  {
+    "code": "16.02",
+    "nama": "KABUPATEN OGAN KOMERING",
+    "ibukota": "Kayu Agung",
+    "lat": -3.4116461216612666,
+    "lng": 104.82302047600152
+  },
+  {
+    "code": "16.03",
+    "nama": "KABUPATEN MUARA ENIM",
+    "ibukota": "Muara Enim",
+    "lat": -3.6556303086592794,
+    "lng": 103.77700425898033
+  },
+  {
+    "code": "16.04",
+    "nama": "KABUPATEN LAHAT",
+    "ibukota": "Lahat",
+    "lat": -3.7781858650486404,
+    "lng": 103.55048129479607
+  },
+  {
+    "code": "16.05",
+    "nama": "KABUPATEN MUSI RAWAS",
+    "ibukota": "Muara Beliti Baru",
+    "lat": -3.243507659535636,
+    "lng": 103.01158628091243
+  },
+  {
+    "code": "16.06",
+    "nama": "KABUPATEN MUSI BANYUASIN",
+    "ibukota": "Sekayu",
+    "lat": -2.8888428202148733,
+    "lng": 103.84022898155693
+  },
+  {
+    "code": "16.07",
+    "nama": "KABUPATEN BANYUASIN",
+    "ibukota": "Pangkalan Balai",
+    "lat": -2.91681146820806,
+    "lng": 104.40664162434949
+  },
+  {
+    "code": "16.08",
+    "nama": "KABUPATEN OGAN KOMERING ULU TIMUR",
+    "ibukota": "Martapura",
+    "lat": -4.368780840384969,
+    "lng": 104.35844673228776
+  },
+  {
+    "code": "16.09",
+    "nama": "KABUPATEN OGAN KOMERING ULU SELATAN",
+    "ibukota": "Muaradua",
+    "lat": -4.532324222637718,
+    "lng": 104.09536192072122
+  },
+  {
+    "code": "16.10",
+    "nama": "KABUPATEN OGAN ILIR",
+    "ibukota": "Indralaya",
+    "lat": -3.2605839796212193,
+    "lng": 104.65253470549459
+  },
+  {
+    "code": "16.11",
+    "nama": "KABUPATEN EMPAT LAWANG",
+    "ibukota": "Tebing Tinggi",
+    "lat": -3.609843671060275,
+    "lng": 103.10276373795163
+  },
+  {
+    "code": "16.12",
+    "nama": "KABUPATEN PENUKAL ABAB LEMATANG ILIR",
+    "ibukota": "Talang Ubi",
+    "lat": -3.3098740053582287,
+    "lng": 103.88405107482733
+  },
+  {
+    "code": "16.13",
+    "nama": "KABUPATEN MUSI RAWAS UTARA",
+    "ibukota": "Rupit",
+    "lat": -2.734689531152489,
+    "lng": 102.90112671236449
+  },
+  {
+    "code": "16.71",
+    "nama": "KOTA PALEMBANG",
+    "ibukota": "Palembang",
+    "lat": -2.991046172915815,
+    "lng": 104.75675098698375
+  },
+  {
+    "code": "16.72",
+    "nama": "KOTA PAGAR ALAM",
+    "ibukota": "Pagar Alam",
+    "lat": -4.039321642834122,
+    "lng": 103.19702046655082
+  },
+  {
+    "code": "16.73",
+    "nama": "KOTA LUBUK LINGGAU",
+    "ibukota": "Lubuklinggau",
+    "lat": -3.3258415506679007,
+    "lng": 102.82538716626468
+  },
+  {
+    "code": "16.74",
+    "nama": "KOTA PRABUMULIH",
+    "ibukota": "Kota Prabumulih",
+    "lat": -3.3689384034331873,
+    "lng": 104.30842635256347
+  },
+  {
+    "code": "17.01",
+    "nama": "KABUPATEN BENGKULU SELATAN",
+    "ibukota": "Manna",
+    "lat": -4.439935303062977,
+    "lng": 102.89520237885483
+  },
+  {
+    "code": "17.02",
+    "nama": "KABUPATEN REJANG LEBONG",
+    "ibukota": "Curup",
+    "lat": -3.4779639096664248,
+    "lng": 102.53188572612797
+  },
+  {
+    "code": "17.03",
+    "nama": "KABUPATEN BENGKULU UTARA",
+    "ibukota": "Arga Makmur",
+    "lat": -3.436858034706668,
+    "lng": 102.2017863093631
+  },
+  {
+    "code": "17.04",
+    "nama": "KABUPATEN KAUR",
+    "ibukota": "Bintuhan",
+    "lat": -4.7591102206280205,
+    "lng": 103.34909985473034
+  },
+  {
+    "code": "17.05",
+    "nama": "KABUPATEN SELUMA",
+    "ibukota": "Tais",
+    "lat": -4.077629925945562,
+    "lng": 102.55625381723668
+  },
+  {
+    "code": "17.06",
+    "nama": "KABUPATEN MUKOMUKO",
+    "ibukota": "Mukomuko",
+    "lat": -2.5527631166770415,
+    "lng": 101.10421399515411
+  },
+  {
+    "code": "17.07",
+    "nama": "KABUPATEN LEBONG",
+    "ibukota": "Muara Aman",
+    "lat": -3.1574485628093467,
+    "lng": 102.18284672681582
+  },
+  {
+    "code": "17.08",
+    "nama": "KABUPATEN KEPAHIANG",
+    "ibukota": "Kepahiang",
+    "lat": -3.6251092126391558,
+    "lng": 102.55634520967017
+  },
+  {
+    "code": "17.09",
+    "nama": "KABUPATEN BENGKULU TENGAH",
+    "ibukota": "Karang Tinggi",
+    "lat": -3.7728554135369468,
+    "lng": 102.3899904291284
+  },
+  {
+    "code": "17.71",
+    "nama": "KOTA BENGKULU",
+    "ibukota": "Bengkulu",
+    "lat": -3.792845099999999,
+    "lng": 102.26076409999996
+  },
+  {
+    "code": "18.01",
+    "nama": "KABUPATEN LAMPUNG SELATAN",
+    "ibukota": "Kalianda",
+    "lat": -5.717676069034854,
+    "lng": 105.58534802478252
+  },
+  {
+    "code": "18.02",
+    "nama": "KABUPATEN LAMPUNG TENGAH",
+    "ibukota": "Gunung Sugih",
+    "lat": -4.977246742581951,
+    "lng": 105.21014035161986
+  },
+  {
+    "code": "18.03",
+    "nama": "KABUPATEN LAMPUNG UTARA",
+    "ibukota": "Kotabumi",
+    "lat": -4.8291901217543,
+    "lng": 104.88744459932492
+  },
+  {
+    "code": "18.04",
+    "nama": "KABUPATEN LAMPUNG BARAT",
+    "ibukota": "Liwa",
+    "lat": -5.018974596354066,
+    "lng": 104.06076281355635
+  },
+  {
+    "code": "18.05",
+    "nama": "KABUPATEN TULANG BAWANG",
+    "ibukota": "Menggala",
+    "lat": -4.494996749237475,
+    "lng": 105.22021203836975
+  },
+  {
+    "code": "18.06",
+    "nama": "KABUPATEN TANGGAMUS",
+    "ibukota": "Kota Agung",
+    "lat": -5.480674664821914,
+    "lng": 104.68229977472107
+  },
+  {
+    "code": "18.07",
+    "nama": "KABUPATEN LAMPUNG TIMUR",
+    "ibukota": "Sukadana",
+    "lat": -5.048183264548101,
+    "lng": 105.52825470212977
+  },
+  {
+    "code": "18.08",
+    "nama": "KABUPATEN WAY KANAN",
+    "ibukota": "Blambangan Umpu",
+    "lat": -4.506182074363012,
+    "lng": 104.51131397505866
+  },
+  {
+    "code": "18.09",
+    "nama": "KABUPATEN PESAWARAN",
+    "ibukota": "Gedong Tataan",
+    "lat": -5.397533024693423,
+    "lng": 105.07010811310506
+  },
+  {
+    "code": "18.10",
+    "nama": "KABUPATEN PRINGSEWU",
+    "ibukota": "Pringsewu",
+    "lat": -5.344241935909573,
+    "lng": 105.00640245995234
+  },
+  {
+    "code": "18.11",
+    "nama": "KABUPATEN MESUJI",
+    "ibukota": "Mesuji",
+    "lat": -3.873162785665348,
+    "lng": 105.42787851469521
+  },
+  {
+    "code": "18.12",
+    "nama": "KABUPATEN TULANG BAWANG BARAT",
+    "ibukota": "Tulang Bawang Tengah",
+    "lat": -4.499407459058168,
+    "lng": 105.11989991165247
+  },
+  {
+    "code": "18.13",
+    "nama": "KABUPATEN PESISIR BARAT",
+    "ibukota": "Krui",
+    "lat": -5.188425335364648,
+    "lng": 103.93458368482928
+  },
+  {
+    "code": "18.71",
+    "nama": "KOTA BANDAR LAMPUNG",
+    "ibukota": "Bandar Lampung",
+    "lat": -5.429579213794452,
+    "lng": 105.26256765111627
+  },
+  {
+    "code": "18.72",
+    "nama": "KOTA METRO",
+    "ibukota": "Metro",
+    "lat": -5.113688728188825,
+    "lng": 105.30690431111174
+  },
+  {
+    "code": "19.01",
+    "nama": "KABUPATEN BANGKA",
+    "ibukota": "Sungai Liat",
+    "lat": -1.8873108002346788,
+    "lng": 106.10482719651391
+  },
+  {
+    "code": "19.02",
+    "nama": "KABUPATEN BELITUNG",
+    "ibukota": "Tanjung Pandan",
+    "lat": -2.742308350486171,
+    "lng": 107.65431549651602
+  },
+  {
+    "code": "19.03",
+    "nama": "KABUPATEN BANGKA SELATAN",
+    "ibukota": "Toboali",
+    "lat": -3.019747321507955,
+    "lng": 106.5117467118603
+  },
+  {
+    "code": "19.04",
+    "nama": "KABUPATEN BANGKA TENGAH",
+    "ibukota": "Koba",
+    "lat": -2.515349261743928,
+    "lng": 106.41589404069474
+  },
+  {
+    "code": "19.05",
+    "nama": "KABUPATEN BANGKA BARAT",
+    "ibukota": "Muntok",
+    "lat": -2.0586102945536235,
+    "lng": 105.20138132535004
+  },
+  {
+    "code": "19.06",
+    "nama": "KABUPATEN BELITUNG TIMUR",
+    "ibukota": "Manggar",
+    "lat": -2.883346486095607,
+    "lng": 108.23930392535223
+  },
+  {
+    "code": "19.71",
+    "nama": "KOTA PANGKAL PINANG",
+    "ibukota": "Pangkalpinang",
+    "lat": -2.1409794439689436,
+    "lng": 106.11591390259511
+  },
+  {
+    "code": "21.01",
+    "nama": "KABUPATEN BINTAN",
+    "ibukota": "Bandar Seri Bentan",
+    "lat": 1.0867044293599752,
+    "lng": 104.50214506989914
+  },
+  {
+    "code": "21.02",
+    "nama": "KABUPATEN KARIMUN",
+    "ibukota": "Tanjung Balai Karimun",
+    "lat": 1.032978125457723,
+    "lng": 103.37578135747897
+  },
+  {
+    "code": "21.03",
+    "nama": "KABUPATEN NATUNA",
+    "ibukota": "Ranai",
+    "lat": 3.923444039666034,
+    "lng": 108.3369318453504
+  },
+  {
+    "code": "21.04",
+    "nama": "KABUPATEN LINGGA",
+    "ibukota": "Daik",
+    "lat": -0.2099928734471007,
+    "lng": 104.60465899766058
+  },
+  {
+    "code": "21.05",
+    "nama": "KABUPATEN KEPULAUAN ANAMBAS",
+    "ibukota": "Tarempa",
+    "lat": 3.2145458693401,
+    "lng": 106.24870240264536
+  },
+  {
+    "code": "21.71",
+    "nama": "KOTA BATAM",
+    "ibukota": "Batam",
+    "lat": 1.1287452751793037,
+    "lng": 104.05533324230443
+  },
+  {
+    "code": "21.72",
+    "nama": "KOTA TANJUNG PINANG",
+    "ibukota": "Tanjungpinang",
+    "lat": 0.9653429680491279,
+    "lng": 104.44098650588683
+  },
+  {
+    "code": "31.01",
+    "nama": "KABUPATEN ADMINISTRASI KEPULAUAN SERIBU",
+    "ibukota": "Pulau Pramuka",
+    "lat": -5.746480997815013,
+    "lng": 106.61316002536523
+  },
+  {
+    "code": "31.71",
+    "nama": "KOTA ADMINISTRASI JAKARTA PUSAT",
+    "ibukota": "Menteng",
+    "lat": -6.172913263118424,
+    "lng": 106.81869625420377
+  },
+  {
+    "code": "31.72",
+    "nama": "KOTA ADMINISTRASI JAKARTA UTARA",
+    "ibukota": "Koja",
+    "lat": -6.1200283357159915,
+    "lng": 106.89249513885989
+  },
+  {
+    "code": "31.73",
+    "nama": "KOTA ADMINISTRASI JAKARTA BARAT",
+    "ibukota": "Kembangan",
+    "lat": -6.184334501192923,
+    "lng": 106.73662053886034
+  },
+  {
+    "code": "31.74",
+    "nama": "KOTA ADMINISTRASI JAKARTA SELATAN",
+    "ibukota": "Kebayoran Baru",
+    "lat": -6.247775007302514,
+    "lng": 106.80763679653259
+  },
+  {
+    "code": "31.75",
+    "nama": "KOTA ADMINISTRASI JAKARTA TIMUR",
+    "ibukota": "Cakung",
+    "lat": -6.2136855478344994,
+    "lng": 106.9440075965323
+  },
+  {
+    "code": "32.01",
+    "nama": "KABUPATEN BOGOR",
+    "ibukota": "Cibinong",
+    "lat": -6.479478948089524,
+    "lng": 106.82471731002641
+  },
+  {
+    "code": "32.02",
+    "nama": "KABUPATEN SUKABUMI",
+    "ibukota": "Palabuhanratu",
+    "lat": -6.989164614549726,
+    "lng": 106.55022261003006
+  },
+  {
+    "code": "32.03",
+    "nama": "KABUPATEN CIANJUR",
+    "ibukota": "Cianjur",
+    "lat": -6.822746173673224,
+    "lng": 107.1394835830441
+  },
+  {
+    "code": "32.04",
+    "nama": "KABUPATEN BANDUNG",
+    "ibukota": "Soreang",
+    "lat": -7.021854779311784,
+    "lng": 107.52755122537383
+  },
+  {
+    "code": "32.05",
+    "nama": "KABUPATEN GARUT",
+    "ibukota": "Tarogong Kidul",
+    "lat": -7.202671667220667,
+    "lng": 107.88606805421097
+  },
+  {
+    "code": "32.06",
+    "nama": "KABUPATEN TASIKMALAYA",
+    "ibukota": "Singaparna",
+    "lat": -7.361038703594784,
+    "lng": 108.11307619839148
+  },
+  {
+    "code": "32.07",
+    "nama": "KABUPATEN CIAMIS",
+    "ibukota": "Ciamis",
+    "lat": -7.325899103457777,
+    "lng": 108.3514012468077
+  },
+  {
+    "code": "32.08",
+    "nama": "KABUPATEN KUNINGAN",
+    "ibukota": "Kuningan",
+    "lat": -6.975864860855258,
+    "lng": 108.48310462537334
+  },
+  {
+    "code": "32.09",
+    "nama": "KABUPATEN CIREBON",
+    "ibukota": "Sumber",
+    "lat": -6.764528033189753,
+    "lng": 108.47861955420773
+  },
+  {
+    "code": "32.10",
+    "nama": "KABUPATEN MAJALENGKA",
+    "ibukota": "Majalengka",
+    "lat": -6.836270833744539,
+    "lng": 108.22755549468556
+  },
+  {
+    "code": "32.11",
+    "nama": "KABUPATEN SUMEDANG",
+    "ibukota": "Sumedang Utara",
+    "lat": -6.86120394309925,
+    "lng": 107.92061689653679
+  },
+  {
+    "code": "32.12",
+    "nama": "KABUPATEN INDRAMAYU",
+    "ibukota": "Indramayu",
+    "lat": -6.327080208332331,
+    "lng": 108.32320909838413
+  },
+  {
+    "code": "32.13",
+    "nama": "KABUPATEN SUBANG",
+    "ibukota": "Subang",
+    "lat": -6.571294853262137,
+    "lng": 107.76235318119123
+  },
+  {
+    "code": "32.14",
+    "nama": "KABUPATEN PURWAKARTA",
+    "ibukota": "Purwakarta",
+    "lat": -6.556211845847212,
+    "lng": 107.44125672537048
+  },
+  {
+    "code": "32.15",
+    "nama": "KABUPATEN KARAWANG",
+    "ibukota": "Karawang Barat",
+    "lat": -6.301616343281738,
+    "lng": 107.30488191002529
+  },
+  {
+    "code": "32.16",
+    "nama": "KABUPATEN BEKASI",
+    "ibukota": "Cikarang Pusat",
+    "lat": -6.247446600000001,
+    "lng": 107.14845209999999
+  },
+  {
+    "code": "32.17",
+    "nama": "KABUPATEN BANDUNG BARAT",
+    "ibukota": "Ngamprah",
+    "lat": -6.865221399999999,
+    "lng": 107.49197670000001
+  },
+  {
+    "code": "32.18",
+    "nama": "KABUPATEN PANGANDARAN",
+    "ibukota": "Parigi",
+    "lat": -7.615061099999999,
+    "lng": 108.49882690000004
+  },
+  {
+    "code": "32.71",
+    "nama": "KOTA BOGOR",
+    "ibukota": "Bogor",
+    "lat": -6.595057464978462,
+    "lng": 106.79411231002724
+  },
+  {
+    "code": "32.72",
+    "nama": "KOTA SUKABUMI",
+    "ibukota": "Sukabumi",
+    "lat": -6.917619028189996,
+    "lng": 106.93185683886544
+  },
+  {
+    "code": "32.73",
+    "nama": "KOTA BANDUNG",
+    "ibukota": "Bandung",
+    "lat": -6.910655826355507,
+    "lng": 107.60986952537303
+  },
+  {
+    "code": "32.74",
+    "nama": "KOTA CIREBON",
+    "ibukota": "Cirebon",
+    "lat": -6.706735309782623,
+    "lng": 108.55824665420744
+  },
+  {
+    "code": "32.75",
+    "nama": "KOTA BEKASI",
+    "ibukota": "Bekasi",
+    "lat": -6.2360139577925855,
+    "lng": 106.9942480407117
+  },
+  {
+    "code": "32.76",
+    "nama": "KOTA DEPOK",
+    "ibukota": "Depok",
+    "lat": -6.394166132635422,
+    "lng": 106.8226891965335
+  },
+  {
+    "code": "32.77",
+    "nama": "KOTA CIMAHI",
+    "ibukota": "Cimahi",
+    "lat": -6.870807159364418,
+    "lng": 107.55515922352156
+  },
+  {
+    "code": "32.78",
+    "nama": "KOTA TASIKMALAYA",
+    "ibukota": "Tasikmalaya",
+    "lat": -7.316053133091321,
+    "lng": 108.19701389654014
+  },
+  {
+    "code": "32.79",
+    "nama": "KOTA BANJAR",
+    "ibukota": "Banjar",
+    "lat": -7.362161223560727,
+    "lng": 108.55958988304805
+  },
+  {
+    "code": "33.01",
+    "nama": "KABUPATEN CILACAP",
+    "ibukota": "Cilacap",
+    "lat": -7.725598913851234,
+    "lng": 109.00953989681535
+  },
+  {
+    "code": "33.02",
+    "nama": "KABUPATEN BANYUMAS",
+    "ibukota": "Purwokerto",
+    "lat": -7.4227990604767795,
+    "lng": 109.23008333914095
+  },
+  {
+    "code": "33.03",
+    "nama": "KABUPATEN PURBALINGGA",
+    "ibukota": "Purbalingga",
+    "lat": -7.388814420295788,
+    "lng": 109.3640761679762
+  },
+  {
+    "code": "33.04",
+    "nama": "KABUPATEN BANJARNEGARA",
+    "ibukota": "Banjarnegara",
+    "lat": -7.395695390770286,
+    "lng": 109.69606973623053
+  },
+  {
+    "code": "33.05",
+    "nama": "KABUPATEN KEBUMEN",
+    "ibukota": "Kebumen",
+    "lat": -7.668443736529897,
+    "lng": 109.65371583117799
+  },
+  {
+    "code": "33.06",
+    "nama": "KABUPATEN PURWOREJO",
+    "ibukota": "Purworejo",
+    "lat": -7.713974600894097,
+    "lng": 110.00829855421505
+  },
+  {
+    "code": "33.07",
+    "nama": "KABUPATEN WONOSOBO",
+    "ibukota": "Wonosobo",
+    "lat": -7.358331142315653,
+    "lng": 109.90516253886881
+  },
+  {
+    "code": "33.08",
+    "nama": "KABUPATEN MAGELANG",
+    "ibukota": "Mungkid",
+    "lat": -7.596984026372694,
+    "lng": 110.22353113036982
+  },
+  {
+    "code": "33.09",
+    "nama": "KABUPATEN BOYOLALI",
+    "ibukota": "Boyolali",
+    "lat": -7.545656104163497,
+    "lng": 110.61059579654192
+  },
+  {
+    "code": "33.10",
+    "nama": "KABUPATEN KLATEN",
+    "ibukota": "Klaten",
+    "lat": -7.712385036340197,
+    "lng": 110.59213566770745
+  },
+  {
+    "code": "33.11",
+    "nama": "KABUPATEN SUKOHARJO",
+    "ibukota": "Sukoharjo",
+    "lat": -7.664598872152095,
+    "lng": 110.83586765421464
+  },
+  {
+    "code": "33.12",
+    "nama": "KABUPATEN WONOGIRI",
+    "ibukota": "Wonogiri",
+    "lat": -7.815058364755334,
+    "lng": 110.9256844677081
+  },
+  {
+    "code": "33.13",
+    "nama": "KABUPATEN KARANGANYAR",
+    "ibukota": "Karanganyar",
+    "lat": -7.595516965884652,
+    "lng": 110.93964029654224
+  },
+  {
+    "code": "33.14",
+    "nama": "KABUPATEN SRAGEN",
+    "ibukota": "Sragen",
+    "lat": -7.426354762546872,
+    "lng": 111.02317943886926
+  },
+  {
+    "code": "33.15",
+    "nama": "KABUPATEN GROBOGAN",
+    "ibukota": "Purwodadi",
+    "lat": -7.082058555310319,
+    "lng": 110.91737159653837
+  },
+  {
+    "code": "33.16",
+    "nama": "KABUPATEN BLORA",
+    "ibukota": "Blora",
+    "lat": -6.969718505731454,
+    "lng": 111.41492279653751
+  },
+  {
+    "code": "33.17",
+    "nama": "KABUPATEN REMBANG",
+    "ibukota": "Rembang",
+    "lat": -6.703466029933058,
+    "lng": 111.34262144071498
+  },
+  {
+    "code": "33.18",
+    "nama": "KABUPATEN PATI",
+    "ibukota": "Pati",
+    "lat": -6.75222674353357,
+    "lng": 111.03994759653601
+  },
+  {
+    "code": "33.19",
+    "nama": "KABUPATEN KUDUS",
+    "ibukota": "Kudus",
+    "lat": -6.805651710957646,
+    "lng": 110.84219531187978
+  },
+  {
+    "code": "33.20",
+    "nama": "KABUPATEN JEPARA",
+    "ibukota": "Jepara",
+    "lat": -6.59009446252794,
+    "lng": 110.66812971187831
+  },
+  {
+    "code": "33.21",
+    "nama": "KABUPATEN DEMAK",
+    "ibukota": "Demak",
+    "lat": -6.891354614610146,
+    "lng": 110.63838933886524
+  },
+  {
+    "code": "33.22",
+    "nama": "KABUPATEN SEMARANG",
+    "ibukota": "Ungaran",
+    "lat": -7.128957393445669,
+    "lng": 110.40409099653884
+  },
+  {
+    "code": "33.23",
+    "nama": "KABUPATEN TEMANGGUNG",
+    "ibukota": "Temanggung",
+    "lat": -7.315316457103409,
+    "lng": 110.18189242537592
+  },
+  {
+    "code": "33.24",
+    "nama": "KABUPATEN KENDAL",
+    "ibukota": "Kendal",
+    "lat": -6.922836880283628,
+    "lng": 110.20356709653716
+  },
+  {
+    "code": "33.25",
+    "nama": "KABUPATEN BATANG",
+    "ibukota": "Batang",
+    "lat": -6.910710871962525,
+    "lng": 109.72968238304469
+  },
+  {
+    "code": "33.26",
+    "nama": "KABUPATEN PEKALONGAN",
+    "ibukota": "Kajen",
+    "lat": -7.0250357325518875,
+    "lng": 109.59114532537376
+  },
+  {
+    "code": "33.27",
+    "nama": "KABUPATEN PEMALANG",
+    "ibukota": "Pemalang",
+    "lat": -6.893151410423199,
+    "lng": 109.38071935420861
+  },
+  {
+    "code": "33.28",
+    "nama": "KABUPATEN TEGAL",
+    "ibukota": "Slawi",
+    "lat": -6.995407828046843,
+    "lng": 109.12789492537367
+  },
+  {
+    "code": "33.29",
+    "nama": "KABUPATEN BREBES",
+    "ibukota": "Brebes",
+    "lat": -6.870110551867783,
+    "lng": 109.03921083886512
+  },
+  {
+    "code": "33.71",
+    "nama": "KOTA MAGELANG",
+    "ibukota": "Magelang",
+    "lat": -7.50371096633142,
+    "lng": 110.22147082537745
+  },
+  {
+    "code": "33.72",
+    "nama": "KOTA SURAKARTA",
+    "ibukota": "Surakarta",
+    "lat": -7.569260552279098,
+    "lng": 110.82945951003452
+  },
+  {
+    "code": "33.73",
+    "nama": "KOTA SALATIGA",
+    "ibukota": "Salatiga",
+    "lat": -7.33043714839692,
+    "lng": 110.5008298965402
+  },
+  {
+    "code": "33.74",
+    "nama": "KOTA SEMARANG",
+    "ibukota": "Semarang",
+    "lat": -6.98167961659711,
+    "lng": 110.4122341695528
+  },
+  {
+    "code": "33.75",
+    "nama": "KOTA PEKALONGAN",
+    "ibukota": "Pekalongan",
+    "lat": -6.896949717498735,
+    "lng": 109.66208089653703
+  },
+  {
+    "code": "33.76",
+    "nama": "KOTA TEGAL",
+    "ibukota": "Tegal",
+    "lat": -6.8704087484501155,
+    "lng": 109.13741611002918
+  },
+  {
+    "code": "34.01",
+    "nama": "KABUPATEN KULON PROGO",
+    "ibukota": "Wates",
+    "lat": -7.857808676282555,
+    "lng": 110.15916128305197
+  },
+  {
+    "code": "34.02",
+    "nama": "KABUPATEN BANTUL",
+    "ibukota": "Bantul",
+    "lat": -7.886189837551494,
+    "lng": 110.3278379965447
+  },
+  {
+    "code": "34.03",
+    "nama": "KABUPATEN GUNUNGKIDUL",
+    "ibukota": "Wonosari",
+    "lat": -7.964079635059824,
+    "lng": 110.6015380965454
+  },
+  {
+    "code": "34.04",
+    "nama": "KABUPATEN SLEMAN",
+    "ibukota": "Sleman",
+    "lat": -7.71654673418279,
+    "lng": 110.35577266770737
+  },
+  {
+    "code": "34.71",
+    "nama": "KOTA YOGYAKARTA",
+    "ibukota": "Yogyakarta",
+    "lat": -7.799905025562796,
+    "lng": 110.39137075421564
+  },
+  {
+    "code": "35.01",
+    "nama": "KABUPATEN PACITAN",
+    "ibukota": "Pacitan",
+    "lat": -8.194484702033753,
+    "lng": 111.10316522606453
+  },
+  {
+    "code": "35.02",
+    "nama": "KABUPATEN PONOROGO",
+    "ibukota": "Ponorogo",
+    "lat": -7.870873802089809,
+    "lng": 111.46254871373611
+  },
+  {
+    "code": "35.03",
+    "nama": "KABUPATEN TRENGGALEK",
+    "ibukota": "Trenggalek",
+    "lat": -8.047910064122286,
+    "lng": 111.70915082348205
+  },
+  {
+    "code": "35.04",
+    "nama": "KABUPATEN TULUNGAGUNG",
+    "ibukota": "Tulungagung",
+    "lat": -8.064364715839401,
+    "lng": 111.90068000547873
+  },
+  {
+    "code": "35.05",
+    "nama": "KABUPATEN BLITAR",
+    "ibukota": "Kanigoro",
+    "lat": -8.12393088642822,
+    "lng": 112.21307421019162
+  },
+  {
+    "code": "35.06",
+    "nama": "KABUPATEN KEDIRI",
+    "ibukota": "Ngasem",
+    "lat": -7.80216489245253,
+    "lng": 112.04111356733358
+  },
+  {
+    "code": "35.07",
+    "nama": "KABUPATEN MALANG",
+    "ibukota": "Kepanjen",
+    "lat": -8.105459029077382,
+    "lng": 112.57329134091296
+  },
+  {
+    "code": "35.08",
+    "nama": "KABUPATEN LUMAJANG",
+    "ibukota": "Lumajang",
+    "lat": -8.135206153280906,
+    "lng": 113.2243946381578
+  },
+  {
+    "code": "35.09",
+    "nama": "KABUPATEN JEMBER",
+    "ibukota": "Jember",
+    "lat": -8.169670975121788,
+    "lng": 113.70215105421875
+  },
+  {
+    "code": "35.10",
+    "nama": "KABUPATEN BANYUWANGI",
+    "ibukota": "Banyuwangi",
+    "lat": -8.223037204830721,
+    "lng": 114.36643523941463
+  },
+  {
+    "code": "35.11",
+    "nama": "KABUPATEN BONDOWOSO",
+    "ibukota": "Bondowoso",
+    "lat": -7.914444581620128,
+    "lng": 113.82185071188832
+  },
+  {
+    "code": "35.12",
+    "nama": "KABUPATEN SITUBONDO",
+    "ibukota": "Situbondo",
+    "lat": -7.707340624354634,
+    "lng": 114.00177518305065
+  },
+  {
+    "code": "35.13",
+    "nama": "KABUPATEN PROBOLINGGO",
+    "ibukota": "Kraksaan",
+    "lat": -7.761818744749144,
+    "lng": 113.41597252537957
+  },
+  {
+    "code": "35.14",
+    "nama": "KABUPATEN PASURUAN",
+    "ibukota": "Bangil",
+    "lat": -7.64901246028997,
+    "lng": 112.90515909654273
+  },
+  {
+    "code": "35.15",
+    "nama": "KABUPATEN SIDOARJO",
+    "ibukota": "Sidoarjo",
+    "lat": -7.447173306341014,
+    "lng": 112.71807833886932
+  },
+  {
+    "code": "35.16",
+    "nama": "KABUPATEN MOJOKERTO",
+    "ibukota": "Mojosari",
+    "lat": -7.462844394027845,
+    "lng": 112.43341998304892
+  },
+  {
+    "code": "35.17",
+    "nama": "KABUPATEN JOMBANG",
+    "ibukota": "Jombang",
+    "lat": -7.556402096019785,
+    "lng": 112.23460958304962
+  },
+  {
+    "code": "35.18",
+    "nama": "KABUPATEN NGANJUK",
+    "ibukota": "Nganjuk",
+    "lat": -7.601982862041979,
+    "lng": 111.90189545421411
+  },
+  {
+    "code": "35.19",
+    "nama": "KABUPATEN MADIUN",
+    "ibukota": "Caruban",
+    "lat": -7.538540959979179,
+    "lng": 111.6534826499319
+  },
+  {
+    "code": "35.20",
+    "nama": "KABUPATEN MAGETAN",
+    "ibukota": "Magetan",
+    "lat": -7.656157297486492,
+    "lng": 111.32926865421445
+  },
+  {
+    "code": "35.21",
+    "nama": "KABUPATEN NGAWI",
+    "ibukota": "Ngawi",
+    "lat": -7.401286050830588,
+    "lng": 111.44544266770494
+  },
+  {
+    "code": "35.22",
+    "nama": "KABUPATEN BOJONEGORO",
+    "ibukota": "Bojonegoro",
+    "lat": -7.149935359747551,
+    "lng": 111.88154262537478
+  },
+  {
+    "code": "35.23",
+    "nama": "KABUPATEN TUBAN",
+    "ibukota": "Tuban",
+    "lat": -6.8961044097904685,
+    "lng": 112.06506272537278
+  },
+  {
+    "code": "35.24",
+    "nama": "KABUPATEN LAMONGAN",
+    "ibukota": "Lamongan",
+    "lat": -7.1210348508171615,
+    "lng": 112.41543434071801
+  },
+  {
+    "code": "35.25",
+    "nama": "KABUPATEN GRESIK",
+    "ibukota": "Gresik",
+    "lat": -7.170587571783878,
+    "lng": 112.59967629653906
+  },
+  {
+    "code": "35.26",
+    "nama": "KABUPATEN BANGKALAN",
+    "ibukota": "Bangkalan",
+    "lat": -7.046392499923124,
+    "lng": 112.73706719653809
+  },
+  {
+    "code": "35.27",
+    "nama": "KABUPATEN SAMPANG",
+    "ibukota": "Sampang",
+    "lat": -7.1875353391978205,
+    "lng": 113.23734031169953
+  },
+  {
+    "code": "35.28",
+    "nama": "KABUPATEN PAMEKASAN",
+    "ibukota": "Pamekasan",
+    "lat": -7.156884154270928,
+    "lng": 113.47188259653895
+  },
+  {
+    "code": "35.29",
+    "nama": "KABUPATEN SUMENEP",
+    "ibukota": "Sumenep",
+    "lat": -7.014033429943415,
+    "lng": 113.86352599653785
+  },
+  {
+    "code": "35.71",
+    "nama": "KOTA KEDIRI",
+    "ibukota": "Kediri",
+    "lat": -7.8121941506978585,
+    "lng": 112.0142841830517
+  },
+  {
+    "code": "35.72",
+    "nama": "KOTA BLITAR",
+    "ibukota": "Blitar",
+    "lat": -8.099174292311863,
+    "lng": 112.1645539118899
+  },
+  {
+    "code": "35.73",
+    "nama": "KOTA MALANG",
+    "ibukota": "Malang",
+    "lat": -7.977788119311085,
+    "lng": 112.6338358100378
+  },
+  {
+    "code": "35.74",
+    "nama": "KOTA PROBOLINGGO",
+    "ibukota": "Probolinggo",
+    "lat": -7.75367770292879,
+    "lng": 113.21423953887185
+  },
+  {
+    "code": "35.75",
+    "nama": "KOTA PASURUAN",
+    "ibukota": "Pasuruan",
+    "lat": -7.647370692892007,
+    "lng": 112.90855041188624
+  },
+  {
+    "code": "35.76",
+    "nama": "KOTA MOJOKERTO",
+    "ibukota": "Mojokerto",
+    "lat": -7.4628151554153925,
+    "lng": 112.43344588575034
+  },
+  {
+    "code": "35.77",
+    "nama": "KOTA MADIUN",
+    "ibukota": "Madiun",
+    "lat": -7.624396873185385,
+    "lng": 111.52064916955761
+  },
+  {
+    "code": "35.78",
+    "nama": "KOTA SURABAYA",
+    "ibukota": "Surabaya",
+    "lat": -7.258891323638141,
+    "lng": 112.74703888119626
+  },
+  {
+    "code": "35.79",
+    "nama": "KOTA BATU",
+    "ibukota": "Batu",
+    "lat": -7.862516051170755,
+    "lng": 112.5133531677289
+  },
+  {
+    "code": "36.01",
+    "nama": "KABUPATEN PANDEGLANG",
+    "ibukota": "Pandeglang",
+    "lat": -6.316855430513631,
+    "lng": 106.11479446982028
+  },
+  {
+    "code": "36.02",
+    "nama": "KABUPATEN LEBAK",
+    "ibukota": "Rangkasbitung",
+    "lat": -6.3607670885178305,
+    "lng": 106.24618699653327
+  },
+  {
+    "code": "36.03",
+    "nama": "KABUPATEN TANGERANG",
+    "ibukota": "Tigaraksa",
+    "lat": -6.269630455565761,
+    "lng": 106.48440474071201
+  },
+  {
+    "code": "36.04",
+    "nama": "KABUPATEN SERANG",
+    "ibukota": "Ciruas",
+    "lat": -6.115302501045602,
+    "lng": 106.15201508303925
+  },
+  {
+    "code": "36.71",
+    "nama": "KOTA TANGERANG",
+    "ibukota": "Tangerang",
+    "lat": -6.164361554952064,
+    "lng": 106.64107113819723
+  },
+  {
+    "code": "36.72",
+    "nama": "KOTA CILEGON",
+    "ibukota": "Cilegon",
+    "lat": -6.00980901882699,
+    "lng": 106.04212868303857
+  },
+  {
+    "code": "36.73",
+    "nama": "KOTA SERANG",
+    "ibukota": "Serang",
+    "lat": -6.1196975739996,
+    "lng": 106.17346069838267
+  },
+  {
+    "code": "36.74",
+    "nama": "KOTA TANGERANG SELATAN",
+    "ibukota": "Tangerang Selatan",
+    "lat": -6.321567965040671,
+    "lng": 106.70774205743535
+  },
+  {
+    "code": "51.01",
+    "nama": "KABUPATEN JEMBRANA",
+    "ibukota": "Negara",
+    "lat": -8.357300895935373,
+    "lng": 114.6369005100411
+  },
+  {
+    "code": "51.02",
+    "nama": "KABUPATEN TABANAN",
+    "ibukota": "Tabanan",
+    "lat": -8.539497666397425,
+    "lng": 115.13103226771442
+  },
+  {
+    "code": "51.03",
+    "nama": "KABUPATEN BADUNG",
+    "ibukota": "Mangupura",
+    "lat": -8.601920881989042,
+    "lng": 115.17914542538679
+  },
+  {
+    "code": "51.04",
+    "nama": "KABUPATEN GIANYAR",
+    "ibukota": "Gianyar",
+    "lat": -8.540851437717537,
+    "lng": 115.32410958305795
+  },
+  {
+    "code": "51.05",
+    "nama": "KABUPATEN KLUNGKUNG",
+    "ibukota": "Semarapura",
+    "lat": -8.534402013006794,
+    "lng": 115.40297954072949
+  },
+  {
+    "code": "51.06",
+    "nama": "KABUPATEN BANGLI",
+    "ibukota": "Bangli",
+    "lat": -8.461762702253463,
+    "lng": 115.35247721644086
+  },
+  {
+    "code": "51.07",
+    "nama": "KABUPATEN KARANGASEM",
+    "ibukota": "Amlapura",
+    "lat": -8.438846951802109,
+    "lng": 115.61223348305695
+  },
+  {
+    "code": "51.08",
+    "nama": "KABUPATEN BULELENG",
+    "ibukota": "Singaraja",
+    "lat": -8.12516022356895,
+    "lng": 115.09284902538256
+  },
+  {
+    "code": "51.71",
+    "nama": "KOTA DENPASAR",
+    "ibukota": "Denpasar",
+    "lat": -8.654458853264748,
+    "lng": 115.21653329890924
+  },
+  {
+    "code": "52.01",
+    "nama": "KABUPATEN LOMBOK BARAT",
+    "ibukota": "Gerung",
+    "lat": -8.681396051887829,
+    "lng": 116.13670528305914
+  },
+  {
+    "code": "52.02",
+    "nama": "KABUPATEN LOMBOK TENGAH",
+    "ibukota": "Praya",
+    "lat": -8.706131863466181,
+    "lng": 116.27003418305937
+  },
+  {
+    "code": "52.03",
+    "nama": "KABUPATEN LOMBOK TIMUR",
+    "ibukota": "Selong",
+    "lat": -8.650938604217814,
+    "lng": 116.52965363887955
+  },
+  {
+    "code": "52.04",
+    "nama": "KABUPATEN SUMBAWA",
+    "ibukota": "Sumbawa Besar",
+    "lat": -8.489511525311054,
+    "lng": 117.4196890006745
+  },
+  {
+    "code": "52.05",
+    "nama": "KABUPATEN DOMPU",
+    "ibukota": "Dompu",
+    "lat": -8.534112083030623,
+    "lng": 118.46474902538593
+  },
+  {
+    "code": "52.06",
+    "nama": "KABUPATEN BIMA",
+    "ibukota": "Woha",
+    "lat": -8.556532639441706,
+    "lng": 118.67015779690297
+  },
+  {
+    "code": "52.07",
+    "nama": "KABUPATEN SUMBAWA BARAT",
+    "ibukota": "Taliwang",
+    "lat": -8.753910149465758,
+    "lng": 116.85426539840077
+  },
+  {
+    "code": "52.08",
+    "nama": "KABUPATEN LOMBOK UTARA",
+    "ibukota": "Tanjung",
+    "lat": -8.35633546555901,
+    "lng": 116.15926985422034
+  },
+  {
+    "code": "52.71",
+    "nama": "KOTA MATARAM",
+    "ibukota": "Mataram",
+    "lat": -8.582728859362096,
+    "lng": 116.10813842538651
+  },
+  {
+    "code": "52.72",
+    "nama": "KOTA BIMA",
+    "ibukota": "Bima",
+    "lat": -8.461655165060522,
+    "lng": 118.74871988305718
+  },
+  {
+    "code": "53.01",
+    "nama": "KABUPATEN KUPANG",
+    "ibukota": "Oelamasi",
+    "lat": -10.072767460089674,
+    "lng": 123.86446322540102
+  },
+  {
+    "code": "53.02",
+    "nama": "KABUPATEN TIMOR TENGAH SELATAN",
+    "ibukota": "Soe",
+    "lat": -9.851780619986599,
+    "lng": 124.26648135633013
+  },
+  {
+    "code": "53.03",
+    "nama": "KABUPATEN TIMOR TENGAH UTARA",
+    "ibukota": "Kefamenanu",
+    "lat": -9.456934944114428,
+    "lng": 124.47508769420945
+  },
+  {
+    "code": "53.04",
+    "nama": "KABUPATEN BELU",
+    "ibukota": "Atambua",
+    "lat": -9.105891366920305,
+    "lng": 124.87357678138326
+  },
+  {
+    "code": "53.05",
+    "nama": "KABUPATEN ALOR",
+    "ibukota": "Kalabahi",
+    "lat": -8.209309443192296,
+    "lng": 124.5734638597916
+  },
+  {
+    "code": "53.06",
+    "nama": "KABUPATEN FLORES TIMUR",
+    "ibukota": "Larantuka",
+    "lat": -8.326454792692857,
+    "lng": 123.00311081827232
+  },
+  {
+    "code": "53.07",
+    "nama": "KABUPATEN SIKKA",
+    "ibukota": "Maumere",
+    "lat": -8.616591300597133,
+    "lng": 122.2080821234478
+  },
+  {
+    "code": "53.08",
+    "nama": "KABUPATEN ENDE",
+    "ibukota": "Ende",
+    "lat": -8.84344514400059,
+    "lng": 121.66223033425577
+  },
+  {
+    "code": "53.09",
+    "nama": "KABUPATEN NGADA",
+    "ibukota": "Bajawa",
+    "lat": -8.785172765189195,
+    "lng": 120.97473007615979
+  },
+  {
+    "code": "53.10",
+    "nama": "KABUPATEN MANGGARAI",
+    "ibukota": "Ruteng",
+    "lat": -8.611446513623472,
+    "lng": 120.4642990196421
+  },
+  {
+    "code": "53.11",
+    "nama": "KABUPATEN SUMBA TIMUR",
+    "ibukota": "Waingapu",
+    "lat": -9.660787895234368,
+    "lng": 120.26131862254613
+  },
+  {
+    "code": "53.12",
+    "nama": "KABUPATEN SUMBA BARAT",
+    "ibukota": "Waikabubak",
+    "lat": -9.647321540554708,
+    "lng": 119.39400717233693
+  },
+  {
+    "code": "53.13",
+    "nama": "KABUPATEN LEMBATA",
+    "ibukota": "Lewoleba",
+    "lat": -8.359888246008067,
+    "lng": 123.45924285276752
+  },
+  {
+    "code": "53.14",
+    "nama": "KABUPATEN ROTE NDAO",
+    "ibukota": "Baa",
+    "lat": -10.75780320710065,
+    "lng": 123.06259078628618
+  },
+  {
+    "code": "53.15",
+    "nama": "KABUPATEN MANGGARAI BARAT",
+    "ibukota": "Labuan Bajo",
+    "lat": -8.495964947540392,
+    "lng": 119.89429877413119
+  },
+  {
+    "code": "53.16",
+    "nama": "KABUPATEN NAGEKEO",
+    "ibukota": "Mbay",
+    "lat": -8.575463250173927,
+    "lng": 121.28112874980738
+  },
+  {
+    "code": "53.17",
+    "nama": "KABUPATEN SUMBA TENGAH",
+    "ibukota": "Waibakul",
+    "lat": -9.62267937221953,
+    "lng": 119.60043476625835
+  },
+  {
+    "code": "53.18",
+    "nama": "KABUPATEN SUMBA BARAT DAYA",
+    "ibukota": "Tambolaka",
+    "lat": -9.391735416331608,
+    "lng": 119.18099193903856
+  },
+  {
+    "code": "53.19",
+    "nama": "KABUPATEN MANGGARAI TIMUR",
+    "ibukota": "Borong",
+    "lat": -8.749471050872256,
+    "lng": 120.60861905890188
+  },
+  {
+    "code": "53.20",
+    "nama": "KABUPATEN SABU RAIJUA",
+    "ibukota": "Seba",
+    "lat": -10.452783457995888,
+    "lng": 121.87803338600901
+  },
+  {
+    "code": "53.21",
+    "nama": "KABUPATEN MALAKA",
+    "ibukota": "Betun",
+    "lat": -9.444597244521727,
+    "lng": 124.91757971876395
+  },
+  {
+    "code": "53.71",
+    "nama": "KOTA KUPANG",
+    "ibukota": "Kupang",
+    "lat": -10.15389633793275,
+    "lng": 123.61939014385608
+  },
+  {
+    "code": "61.01",
+    "nama": "KABUPATEN SAMBAS",
+    "ibukota": "Sambas",
+    "lat": 1.3610923732904279,
+    "lng": 109.3285001118564
+  },
+  {
+    "code": "61.02",
+    "nama": "KABUPATEN MEMPAWAH",
+    "ibukota": "Mempawah",
+    "lat": 0.3507375156189089,
+    "lng": 108.96247645418383
+  },
+  {
+    "code": "61.03",
+    "nama": "KABUPATEN SANGGAU",
+    "ibukota": "Sanggau",
+    "lat": 0.12348442018479931,
+    "lng": 110.59604636952717
+  },
+  {
+    "code": "61.04",
+    "nama": "KABUPATEN KETAPANG",
+    "ibukota": "Ketapang",
+    "lat": -1.8442282167132769,
+    "lng": 109.97893875233444
+  },
+  {
+    "code": "61.05",
+    "nama": "KABUPATEN SINTANG",
+    "ibukota": "Sintang",
+    "lat": 0.0786531223680243,
+    "lng": 111.49548392534787
+  },
+  {
+    "code": "61.06",
+    "nama": "KABUPATEN KAPUAS HULU",
+    "ibukota": "Putussibau",
+    "lat": 0.8792574508162577,
+    "lng": 112.92539148302002
+  },
+  {
+    "code": "61.07",
+    "nama": "KABUPATEN BENGKAYANG",
+    "ibukota": "Bengkayang",
+    "lat": 0.8691040170174341,
+    "lng": 109.49749129836343
+  },
+  {
+    "code": "61.08",
+    "nama": "KABUPATEN LANDAK",
+    "ibukota": "Ngabang",
+    "lat": 0.37478897210209017,
+    "lng": 109.9382701253479
+  },
+  {
+    "code": "61.09",
+    "nama": "KABUPATEN SEKADAU",
+    "ibukota": "Sekadau",
+    "lat": 0.007190078560764424,
+    "lng": 110.95471874069129
+  },
+  {
+    "code": "61.10",
+    "nama": "KABUPATEN MELAWI",
+    "ibukota": "Nanga Pinoh",
+    "lat": -0.3769284988267002,
+    "lng": 111.7643663695273
+  },
+  {
+    "code": "61.11",
+    "nama": "KABUPATEN KAYONG UTARA",
+    "ibukota": "Sukadana",
+    "lat": -1.253324768640413,
+    "lng": 109.95437986952808
+  },
+  {
+    "code": "61.12",
+    "nama": "KABUPATEN KUBU RAYA",
+    "ibukota": "Sungai Raya",
+    "lat": -0.12685886609816646,
+    "lng": 109.40395645418373
+  },
+  {
+    "code": "61.71",
+    "nama": "KOTA PONTIANAK",
+    "ibukota": "Pontianak",
+    "lat": -0.022086396871511572,
+    "lng": 109.3381039118554
+  },
+  {
+    "code": "61.72",
+    "nama": "KOTA SINGKAWANG",
+    "ibukota": "Singkawang",
+    "lat": 0.904786196799786,
+    "lng": 108.97740501185594
+  },
+  {
+    "code": "62.01",
+    "nama": "KABUPATEN KOTAWARINGIN BARAT",
+    "ibukota": "Pangkalan Bun",
+    "lat": -2.6922174879548355,
+    "lng": 111.63434121272037
+  },
+  {
+    "code": "62.02",
+    "nama": "KABUPATEN KOTAWARINGIN TIMUR",
+    "ibukota": "Sampit",
+    "lat": -2.537536373508974,
+    "lng": 112.94101118060833
+  },
+  {
+    "code": "62.03",
+    "nama": "KABUPATEN KAPUAS",
+    "ibukota": "Kuala Kapuas",
+    "lat": -2.9644660187868714,
+    "lng": 114.4161336148058
+  },
+  {
+    "code": "62.04",
+    "nama": "KABUPATEN BARITO SELATAN",
+    "ibukota": "Buntok",
+    "lat": -1.718998796838818,
+    "lng": 114.84513147281662
+  },
+  {
+    "code": "62.05",
+    "nama": "KABUPATEN BARITO UTARA",
+    "ibukota": "Muara Teweh",
+    "lat": -0.9520746870429637,
+    "lng": 114.89845405524693
+  },
+  {
+    "code": "62.06",
+    "nama": "KABUPATEN KATINGAN",
+    "ibukota": "Kasongan",
+    "lat": -1.8807186625388674,
+    "lng": 113.39917637503677
+  },
+  {
+    "code": "62.07",
+    "nama": "KABUPATEN SERUYAN",
+    "ibukota": "Kuala Pembuang",
+    "lat": -3.4138432398482084,
+    "lng": 112.54170361471685
+  },
+  {
+    "code": "62.08",
+    "nama": "KABUPATEN SUKAMARA",
+    "ibukota": "Sukamara",
+    "lat": -2.7605344039108397,
+    "lng": 111.17662961478362
+  },
+  {
+    "code": "62.09",
+    "nama": "KABUPATEN LAMANDAU",
+    "ibukota": "Nanga Bulik",
+    "lat": -2.1848222337113796,
+    "lng": 111.42761967058787
+  },
+  {
+    "code": "62.10",
+    "nama": "KABUPATEN GUNUNG MAS",
+    "ibukota": "Kuala Kurun",
+    "lat": -1.1272585021152817,
+    "lng": 113.8438717306911
+  },
+  {
+    "code": "62.11",
+    "nama": "KABUPATEN PULANG PISAU",
+    "ibukota": "Pulang Pisau",
+    "lat": -2.7164345343156215,
+    "lng": 114.30473004401904
+  },
+  {
+    "code": "62.12",
+    "nama": "KABUPATEN MURUNG RAYA",
+    "ibukota": "Puruk Cahu",
+    "lat": -0.6402071749256474,
+    "lng": 114.56874629288852
+  },
+  {
+    "code": "62.13",
+    "nama": "KABUPATEN BARITO TIMUR",
+    "ibukota": "Tamiang Layang",
+    "lat": -2.115344993770098,
+    "lng": 115.16920098606302
+  },
+  {
+    "code": "62.71",
+    "nama": "KOTA PALANGKARAYA",
+    "ibukota": "Palangka Raya",
+    "lat": -2.173996226380074,
+    "lng": 113.8802702994111
+  },
+  {
+    "code": "63.01",
+    "nama": "KABUPATEN TANAH LAUT",
+    "ibukota": "Pelaihari",
+    "lat": -3.799466847049419,
+    "lng": 114.78255114131447
+  },
+  {
+    "code": "63.02",
+    "nama": "KABUPATEN KOTABARU",
+    "ibukota": "Kotabaru",
+    "lat": -3.2362388666435793,
+    "lng": 116.22797534143119
+  },
+  {
+    "code": "63.03",
+    "nama": "KABUPATEN BANJAR",
+    "ibukota": "Martapura",
+    "lat": -3.408734828681626,
+    "lng": 114.84815554140891
+  },
+  {
+    "code": "63.04",
+    "nama": "KABUPATEN BARITO KUALA",
+    "ibukota": "Marabahan",
+    "lat": -2.9783388223443703,
+    "lng": 114.76579532814996
+  },
+  {
+    "code": "63.05",
+    "nama": "KABUPATEN TAPIN",
+    "ibukota": "Rantau",
+    "lat": -2.932105977155375,
+    "lng": 115.16329842419783
+  },
+  {
+    "code": "63.06",
+    "nama": "KABUPATEN HULU SUNGAI SELATAN",
+    "ibukota": "Kandangan",
+    "lat": -2.786510324118423,
+    "lng": 115.26594525712335
+  },
+  {
+    "code": "63.07",
+    "nama": "KABUPATEN HULU SUNGAI TENGAH",
+    "ibukota": "Barabai",
+    "lat": -2.584768110610726,
+    "lng": 115.38453172508864
+  },
+  {
+    "code": "63.08",
+    "nama": "KABUPATEN HULU SUNGAI UTARA",
+    "ibukota": "Amuntai",
+    "lat": -2.4188734176622435,
+    "lng": 115.254335243741
+  },
+  {
+    "code": "63.09",
+    "nama": "KABUPATEN TABALONG",
+    "ibukota": "Tanjung",
+    "lat": -2.1643540668202728,
+    "lng": 115.38235677273519
+  },
+  {
+    "code": "63.10",
+    "nama": "KABUPATEN TANAH BUMBU",
+    "ibukota": "Batulicin",
+    "lat": -3.4832399331677077,
+    "lng": 115.94681434136322
+  },
+  {
+    "code": "63.11",
+    "nama": "KABUPATEN BALANGAN",
+    "ibukota": "Paringin",
+    "lat": -2.36356752319171,
+    "lng": 115.47108222829301
+  },
+  {
+    "code": "63.71",
+    "nama": "KOTA BANJARMASIN",
+    "ibukota": "Banjarmasin",
+    "lat": -3.327490958483104,
+    "lng": 114.58899911265445
+  },
+  {
+    "code": "63.72",
+    "nama": "KOTA BANJARBARU",
+    "ibukota": "Banjarbaru",
+    "lat": -3.438617247106197,
+    "lng": 114.83106062806887
+  },
+  {
+    "code": "64.01",
+    "nama": "KABUPATEN PASER",
+    "ibukota": "Tana Paser",
+    "lat": -1.9104348021556423,
+    "lng": 116.19132949946525
+  },
+  {
+    "code": "64.02",
+    "nama": "KABUPATEN KUTAI KARTANEGARA",
+    "ibukota": "Tenggarong",
+    "lat": -0.4427799289927499,
+    "lng": 116.99867075751636
+  },
+  {
+    "code": "64.03",
+    "nama": "KABUPATEN BERAU",
+    "ibukota": "Tanjung Redeb",
+    "lat": 2.1500322293440193,
+    "lng": 117.50760061575453
+  },
+  {
+    "code": "64.07",
+    "nama": "KABUPATEN KUTAI BARAT",
+    "ibukota": "Sendawar",
+    "lat": -0.2365477692797606,
+    "lng": 115.69643256908253
+  },
+  {
+    "code": "64.08",
+    "nama": "KABUPATEN KUTAI TIMUR",
+    "ibukota": "Sangatta",
+    "lat": 0.5256821109783744,
+    "lng": 117.60821781465334
+  },
+  {
+    "code": "64.09",
+    "nama": "KABUPATEN PENAJAM PASER UTARA",
+    "ibukota": "Penajam",
+    "lat": -1.308203498951236,
+    "lng": 116.72690384014312
+  },
+  {
+    "code": "64.11",
+    "nama": "KABUPATEN MAHAKAM ULU",
+    "ibukota": "Ujoh Bilang",
+    "lat": 0.5056814783065791,
+    "lng": 115.27080682675607
+  },
+  {
+    "code": "64.71",
+    "nama": "KOTA BALIKPAPAN",
+    "ibukota": "Balikpapan",
+    "lat": -1.276337448127985,
+    "lng": 116.82776028626806
+  },
+  {
+    "code": "64.72",
+    "nama": "KOTA SAMARINDA",
+    "ibukota": "Samarinda",
+    "lat": -0.491364825551253,
+    "lng": 117.14598009498553
+  },
+  {
+    "code": "64.74",
+    "nama": "KOTA BONTANG",
+    "ibukota": "Bontang",
+    "lat": 0.06954899217650308,
+    "lng": 117.44419874425222
+  },
+  {
+    "code": "65.01",
+    "nama": "KABUPATEN BULUNGAN",
+    "ibukota": "Tanjung Selor",
+    "lat": 2.840859024940894,
+    "lng": 117.3980777424597
+  },
+  {
+    "code": "65.02",
+    "nama": "KABUPATEN MALINAU",
+    "ibukota": "Malinau",
+    "lat": 3.5519331947811477,
+    "lng": 116.62208456556772
+  },
+  {
+    "code": "65.03",
+    "nama": "KABUPATEN NUNUKAN",
+    "ibukota": "Nunukan",
+    "lat": 4.077076241826642,
+    "lng": 117.71891117176128
+  },
+  {
+    "code": "65.04",
+    "nama": "KABUPATEN TANA TIDUNG",
+    "ibukota": "Tideng Pale",
+    "lat": 3.6022672070166344,
+    "lng": 116.90275124391299
+  },
+  {
+    "code": "65.71",
+    "nama": "KOTA TARAKAN",
+    "ibukota": "Tarakan",
+    "lat": 3.313742611777654,
+    "lng": 117.60485527164477
+  },
+  {
+    "code": "71.01",
+    "nama": "KABUPATEN BOLAANG MONGONDOW",
+    "ibukota": "Lolak",
+    "lat": 0.8706059890875782,
+    "lng": 124.02440439997804
+  },
+  {
+    "code": "71.02",
+    "nama": "KABUPATEN MINAHASA",
+    "ibukota": "Tondano",
+    "lat": 1.3007636720213933,
+    "lng": 124.91086981555465
+  },
+  {
+    "code": "71.03",
+    "nama": "KABUPATEN KEPULAUAN SANGIHE",
+    "ibukota": "Tahuna",
+    "lat": 3.6124519530653463,
+    "lng": 125.49964284257182
+  },
+  {
+    "code": "71.04",
+    "nama": "KABUPATEN KEPULAUAN TALAUD",
+    "ibukota": "Melonguane",
+    "lat": 4.005791698949146,
+    "lng": 126.68188419135473
+  },
+  {
+    "code": "71.05",
+    "nama": "KABUPATEN MINAHASA SELATAN",
+    "ibukota": "Amurang",
+    "lat": 1.213251206534312,
+    "lng": 124.59716997112689
+  },
+  {
+    "code": "71.06",
+    "nama": "KABUPATEN MINAHASA UTARA",
+    "ibukota": "Airmadidi",
+    "lat": 1.4590614069048187,
+    "lng": 124.97472972676134
+  },
+  {
+    "code": "71.07",
+    "nama": "KABUPATEN MINAHASA TENGGARA",
+    "ibukota": "Ratahan",
+    "lat": 1.0418132213011337,
+    "lng": 124.79762142886007
+  },
+  {
+    "code": "71.08",
+    "nama": "KABUPATEN BOLAANG MONGONDOW UTARA",
+    "ibukota": "Boroko",
+    "lat": 0.9064567526907839,
+    "lng": 123.25905058744213
+  },
+  {
+    "code": "71.09",
+    "nama": "KABUPATEN KEP. SIAU TAGULANDANG BIARO",
+    "ibukota": "Ondong Siau",
+    "lat": 2.744597043553609,
+    "lng": 125.36228788467754
+  },
+  {
+    "code": "71.10",
+    "nama": "KABUPATEN BOLAANG MONGONDOW TIMUR",
+    "ibukota": "Tutuyan",
+    "lat": 0.7685233845178085,
+    "lng": 124.61317307103388
+  },
+  {
+    "code": "71.11",
+    "nama": "KABUPATEN BOLAANG MONGONDOW SELATAN",
+    "ibukota": "Molibagu",
+    "lat": 0.38353955588220484,
+    "lng": 124.04788389200526
+  },
+  {
+    "code": "71.71",
+    "nama": "KOTA MANADO",
+    "ibukota": "Manado",
+    "lat": 1.484553653349368,
+    "lng": 124.84912511558082
+  },
+  {
+    "code": "71.72",
+    "nama": "KOTA BITUNG",
+    "ibukota": "Bitung",
+    "lat": 1.4453964356838027,
+    "lng": 125.1819828268371
+  },
+  {
+    "code": "71.73",
+    "nama": "KOTA TOMOHON",
+    "ibukota": "Tomohon",
+    "lat": 1.3145248488354484,
+    "lng": 124.82744674228223
+  },
+  {
+    "code": "71.74",
+    "nama": "KOTA KOTAMOBAGU",
+    "ibukota": "Kotamobagu",
+    "lat": 0.743496821258547,
+    "lng": 124.31266847335326
+  },
+  {
+    "code": "72.01",
+    "nama": "KABUPATEN BANGGAI",
+    "ibukota": "Luwuk",
+    "lat": -0.9943229896836165,
+    "lng": 122.78853827900993
+  },
+  {
+    "code": "72.02",
+    "nama": "KABUPATEN POSO",
+    "ibukota": "Poso",
+    "lat": -1.3952022331805114,
+    "lng": 120.75482448623922
+  },
+  {
+    "code": "72.03",
+    "nama": "KABUPATEN DONGGALA",
+    "ibukota": "Banawa",
+    "lat": -0.6784643651141344,
+    "lng": 119.75257412858682
+  },
+  {
+    "code": "72.04",
+    "nama": "KABUPATEN TOLI-TOLI",
+    "ibukota": "Tolitoli",
+    "lat": 1.0184933341744755,
+    "lng": 120.79802306837281
+  },
+  {
+    "code": "72.05",
+    "nama": "KABUPATEN BUOL",
+    "ibukota": "Buol",
+    "lat": 1.169077637159471,
+    "lng": 121.40975635779172
+  },
+  {
+    "code": "72.06",
+    "nama": "KABUPATEN MOROWALI",
+    "ibukota": "Bungku",
+    "lat": -2.480863226531761,
+    "lng": 121.93428529937842
+  },
+  {
+    "code": "72.07",
+    "nama": "KABUPATEN BANGGAI KEPULAUAN",
+    "ibukota": "Salakan",
+    "lat": -1.3119041730240604,
+    "lng": 123.29844358843701
+  },
+  {
+    "code": "72.08",
+    "nama": "KABUPATEN PARIGI MOUTONG",
+    "ibukota": "Parigi",
+    "lat": -0.8054270040019127,
+    "lng": 120.16032341521101
+  },
+  {
+    "code": "72.09",
+    "nama": "KABUPATEN TOJO UNA UNA",
+    "ibukota": "Ampana",
+    "lat": -0.9146507390533831,
+    "lng": 121.588520770778
+  },
+  {
+    "code": "72.10",
+    "nama": "KABUPATEN SIGI",
+    "ibukota": "Sigi Biromaru",
+    "lat": -1.0473982691058936,
+    "lng": 119.95034087728645
+  },
+  {
+    "code": "72.11",
+    "nama": "KABUPATEN BANGGAI LAUT",
+    "ibukota": "Banggai",
+    "lat": -1.6062920063926547,
+    "lng": 123.4963867573023
+  },
+  {
+    "code": "72.12",
+    "nama": "KABUPATEN MOROWALI UTARA",
+    "ibukota": "Kolonodale",
+    "lat": -1.9772829228540625,
+    "lng": 121.33550832771283
+  },
+  {
+    "code": "72.71",
+    "nama": "KOTA PALU",
+    "ibukota": "Palu",
+    "lat": -0.8999595654952609,
+    "lng": 119.89102154408883
+  },
+  {
+    "code": "73.01",
+    "nama": "KABUPATEN KEPULAUAN SELAYAR",
+    "ibukota": "Benteng",
+    "lat": -6.120175497106447,
+    "lng": 120.46634581441285
+  },
+  {
+    "code": "73.02",
+    "nama": "KABUPATEN BULUKUMBA",
+    "ibukota": "Bulukumba",
+    "lat": -5.558243996799272,
+    "lng": 120.19308054104557
+  },
+  {
+    "code": "73.03",
+    "nama": "KABUPATEN BANTAENG",
+    "ibukota": "Bantaeng",
+    "lat": -5.5531536726224795,
+    "lng": 119.96718599882868
+  },
+  {
+    "code": "73.04",
+    "nama": "KABUPATEN JENEPONTO",
+    "ibukota": "Bontosunggu",
+    "lat": -5.67694518150875,
+    "lng": 119.74938992549147
+  },
+  {
+    "code": "73.05",
+    "nama": "KABUPATEN TAKALAR",
+    "ibukota": "Pattallassang",
+    "lat": -5.4254592918321345,
+    "lng": 119.44063086993823
+  },
+  {
+    "code": "73.06",
+    "nama": "KABUPATEN GOWA",
+    "ibukota": "Sungguminasa",
+    "lat": -5.199807421044581,
+    "lng": 119.45319036991962
+  },
+  {
+    "code": "73.07",
+    "nama": "KABUPATEN SINJAI",
+    "ibukota": "Balangnipa",
+    "lat": -5.119898627419877,
+    "lng": 120.2354438144652
+  },
+  {
+    "code": "73.08",
+    "nama": "KABUPATEN BONE",
+    "ibukota": "Watampone",
+    "lat": -4.539251732825663,
+    "lng": 120.30925454114436
+  },
+  {
+    "code": "73.09",
+    "nama": "KABUPATEN MAROS",
+    "ibukota": "Turikale",
+    "lat": -5.01614872131246,
+    "lng": 119.57445936973654
+  },
+  {
+    "code": "73.10",
+    "nama": "KABUPATEN PANGKAJENE DAN KEPULAUAN",
+    "ibukota": "Pangkajene",
+    "lat": -4.845732154757298,
+    "lng": 119.5598290821929
+  },
+  {
+    "code": "73.11",
+    "nama": "KABUPATEN BARRU",
+    "ibukota": "Barru",
+    "lat": -4.4140407769508325,
+    "lng": 119.61729394119529
+  },
+  {
+    "code": "73.12",
+    "nama": "KABUPATEN SOPPENG",
+    "ibukota": "Watansoppeng",
+    "lat": -4.3644497502828505,
+    "lng": 119.89777167015757
+  },
+  {
+    "code": "73.13",
+    "nama": "KABUPATEN WAJO",
+    "ibukota": "Sengkang",
+    "lat": -4.1120716633903855,
+    "lng": 120.02715621245426
+  },
+  {
+    "code": "73.14",
+    "nama": "KABUPATEN SIDENRENG RAPPANG",
+    "ibukota": "Pangkajene Sidenreng",
+    "lat": -3.933052597666273,
+    "lng": 119.76930544132097
+  },
+  {
+    "code": "73.15",
+    "nama": "KABUPATEN PINRANG",
+    "ibukota": "Pinrang",
+    "lat": -3.809259094007871,
+    "lng": 119.65000307873112
+  },
+  {
+    "code": "73.16",
+    "nama": "KABUPATEN ENREKANG",
+    "ibukota": "Enrekang",
+    "lat": -3.588329898134274,
+    "lng": 119.77030102200364
+  },
+  {
+    "code": "73.17",
+    "nama": "KABUPATEN LUWU",
+    "ibukota": "Belopa",
+    "lat": -3.394691969745157,
+    "lng": 120.36551044795807
+  },
+  {
+    "code": "73.18",
+    "nama": "KABUPATEN TANA TORAJA",
+    "ibukota": "Makale",
+    "lat": -3.0865430500830704,
+    "lng": 119.85708269925097
+  },
+  {
+    "code": "73.22",
+    "nama": "KABUPATEN LUWU UTARA",
+    "ibukota": "Masamba",
+    "lat": -2.5498538223374445,
+    "lng": 120.34615805711422
+  },
+  {
+    "code": "73.24",
+    "nama": "KABUPATEN LUWU TIMUR",
+    "ibukota": "Malili",
+    "lat": -2.6162481191655704,
+    "lng": 121.12410632820034
+  },
+  {
+    "code": "73.26",
+    "nama": "KABUPATEN TORAJA UTARA",
+    "ibukota": "Rantepao",
+    "lat": -2.9736212067823917,
+    "lng": 119.89482069925177
+  },
+  {
+    "code": "73.71",
+    "nama": "KOTA MAKASSAR",
+    "ibukota": "Makassar",
+    "lat": -5.133215561201631,
+    "lng": 119.40783685662606
+  },
+  {
+    "code": "73.72",
+    "nama": "KOTA PAREPARE",
+    "ibukota": "Parepare",
+    "lat": -4.027782140067662,
+    "lng": 119.63332752802752
+  },
+  {
+    "code": "73.73",
+    "nama": "KOTA PALOPO",
+    "ibukota": "Palopo",
+    "lat": -3.008386458063242,
+    "lng": 120.20156382818331
+  },
+  {
+    "code": "74.01",
+    "nama": "KABUPATEN KOLAKA",
+    "ibukota": "Kolaka",
+    "lat": -4.060808748107698,
+    "lng": 121.61611935687937
+  },
+  {
+    "code": "74.02",
+    "nama": "KABUPATEN KONAWE",
+    "ibukota": "Unaaha",
+    "lat": -3.854233561558946,
+    "lng": 122.04272734128605
+  },
+  {
+    "code": "74.03",
+    "nama": "KABUPATEN MUNA",
+    "ibukota": "Raha",
+    "lat": -4.797870620269443,
+    "lng": 122.71895870272489
+  },
+  {
+    "code": "74.04",
+    "nama": "KABUPATEN BUTON",
+    "ibukota": "Pasarwajo",
+    "lat": -5.495773575456685,
+    "lng": 122.84013943527818
+  },
+  {
+    "code": "74.05",
+    "nama": "KABUPATEN KONAWE SELATAN",
+    "ibukota": "Andolo",
+    "lat": -4.332035736807719,
+    "lng": 122.28131524347981
+  },
+  {
+    "code": "74.06",
+    "nama": "KABUPATEN BOMBANA",
+    "ibukota": "Rumbia",
+    "lat": -4.747234642989351,
+    "lng": 122.0110926542551
+  },
+  {
+    "code": "74.07",
+    "nama": "KABUPATEN WAKATOBI",
+    "ibukota": "Wangi-Wangi",
+    "lat": -5.328479461578021,
+    "lng": 123.53889135825119
+  },
+  {
+    "code": "74.08",
+    "nama": "KABUPATEN KOLAKA UTARA",
+    "ibukota": "Lasusua",
+    "lat": -3.4901354632505868,
+    "lng": 120.88752770777094
+  },
+  {
+    "code": "74.09",
+    "nama": "KABUPATEN KONAWE UTARA",
+    "ibukota": "Wanggudu",
+    "lat": -3.51235292694681,
+    "lng": 122.11073191638067
+  },
+  {
+    "code": "74.10",
+    "nama": "KABUPATEN BUTON UTARA",
+    "ibukota": "Buranga",
+    "lat": -4.8010073959736,
+    "lng": 122.98309527349197
+  },
+  {
+    "code": "74.11",
+    "nama": "KABUPATEN KOLAKA TIMUR",
+    "ibukota": "Tirawuta",
+    "lat": -4.000510057990807,
+    "lng": 121.8619498140791
+  },
+  {
+    "code": "74.12",
+    "nama": "KABUPATEN KONAWE KEPULAUAN",
+    "ibukota": "Langara",
+    "lat": -4.052608169270012,
+    "lng": 122.9885847942083
+  },
+  {
+    "code": "74.13",
+    "nama": "KABUPATEN MUNA BARAT",
+    "ibukota": "Sawerigadi",
+    "lat": -4.7917142624455,
+    "lng": 122.49418357893698
+  },
+  {
+    "code": "74.14",
+    "nama": "KABUPATEN BUTON TENGAH",
+    "ibukota": "Labungkari",
+    "lat": -5.316413937156861,
+    "lng": 122.53197889106548
+  },
+  {
+    "code": "74.15",
+    "nama": "KABUPATEN BUTON SELATAN",
+    "ibukota": "Batauga",
+    "lat": -5.608164675860151,
+    "lng": 122.6006216432974
+  },
+  {
+    "code": "74.71",
+    "nama": "KOTA KENDARI",
+    "ibukota": "Kendari",
+    "lat": -3.9729017385837686,
+    "lng": 122.51174077056197
+  },
+  {
+    "code": "74.72",
+    "nama": "KOTA BAU BAU",
+    "ibukota": "Bau-Bau",
+    "lat": -5.485071885684611,
+    "lng": 122.58479937279147
+  },
+  {
+    "code": "75.01",
+    "nama": "KABUPATEN GORONTALO",
+    "ibukota": "Limboto",
+    "lat": 0.6290030224702096,
+    "lng": 122.98093758487616
+  },
+  {
+    "code": "75.02",
+    "nama": "KABUPATEN BOALEMO",
+    "ibukota": "Tilamuta",
+    "lat": 0.5292719285160986,
+    "lng": 122.34754187571235
+  },
+  {
+    "code": "75.03",
+    "nama": "KABUPATEN BONE BOLANGO",
+    "ibukota": "Suwawa",
+    "lat": 0.5574113394247833,
+    "lng": 123.14391729846989
+  },
+  {
+    "code": "75.04",
+    "nama": "KABUPATEN POHUWATO",
+    "ibukota": "Marisa",
+    "lat": 0.7055277999999999,
+    "lng": 121.71954589999996
+  },
+  {
+    "code": "75.05",
+    "nama": "KABUPATEN GORONTALO UTARA",
+    "ibukota": "Kwandang",
+    "lat": 0.7909498464253044,
+    "lng": 122.86871529758803
+  },
+  {
+    "code": "75.71",
+    "nama": "KOTA GORONTALO",
+    "ibukota": "Gorontalo",
+    "lat": 0.5319060577592112,
+    "lng": 123.0595026528477
+  },
+  {
+    "code": "76.01",
+    "nama": "KABUPATEN PASANGKAYU",
+    "ibukota": "Pasangkayu",
+    "lat": -1.1737447997757244,
+    "lng": 119.37723724714068
+  },
+  {
+    "code": "76.02",
+    "nama": "KABUPATEN MAMUJU",
+    "ibukota": "Mamuju",
+    "lat": -2.6897491591296983,
+    "lng": 118.88453367460207
+  },
+  {
+    "code": "76.03",
+    "nama": "KABUPATEN MAMASA",
+    "ibukota": "Mamasa",
+    "lat": -2.9556254753926536,
+    "lng": 119.36286435705937
+  },
+  {
+    "code": "76.04",
+    "nama": "KABUPATEN POLEWALI MANDAR",
+    "ibukota": "Polewali",
+    "lat": -3.4077171800221633,
+    "lng": 119.31115423620673
+  },
+  {
+    "code": "76.05",
+    "nama": "KABUPATEN MAJENE",
+    "ibukota": "Banggae",
+    "lat": -3.548096071882418,
+    "lng": 118.95929449246914
+  },
+  {
+    "code": "76.06",
+    "nama": "KABUPATEN MAMUJU TENGAH",
+    "ibukota": "Tobadak",
+    "lat": -2.08191948325633,
+    "lng": 119.30101480907719
+  },
+  {
+    "code": "81.01",
+    "nama": "KABUPATEN MALUKU TENGAH",
+    "ibukota": "Masohi",
+    "lat": -3.3042648189510224,
+    "lng": 128.95408633796967
+  },
+  {
+    "code": "81.02",
+    "nama": "KABUPATEN MALUKU TENGGARA",
+    "ibukota": "Langgur",
+    "lat": -5.682916545472394,
+    "lng": 132.71727708818904
+  },
+  {
+    "code": "81.03",
+    "nama": "KABUPATEN KEPULAUAN TANIMBAR",
+    "ibukota": "",
+    "lat": -7.970115508208761,
+    "lng": 131.3122650572608
+  },
+  {
+    "code": "81.04",
+    "nama": "KABUPATEN BURU",
+    "ibukota": "Namlea",
+    "lat": -3.2591745680268827,
+    "lng": 127.10278183791851
+  },
+  {
+    "code": "81.05",
+    "nama": "KABUPATEN SERAM BAGIAN TIMUR",
+    "ibukota": "Bula",
+    "lat": -3.10374969502556,
+    "lng": 130.4886076064629
+  },
+  {
+    "code": "81.06",
+    "nama": "KABUPATEN SERAM BAGIAN BARAT",
+    "ibukota": "Piru",
+    "lat": -3.066663330229327,
+    "lng": 128.23003905355495
+  },
+  {
+    "code": "81.07",
+    "nama": "KABUPATEN KEPULAUAN ARU",
+    "ibukota": "Dobo",
+    "lat": -5.775177775557766,
+    "lng": 134.21458787827214
+  },
+  {
+    "code": "81.08",
+    "nama": "KABUPATEN MALUKU BARAT DAYA",
+    "ibukota": "Tiakur",
+    "lat": -8.148038324123522,
+    "lng": 127.8015502463786
+  },
+  {
+    "code": "81.09",
+    "nama": "KABUPATEN BURU SELATAN",
+    "ibukota": "Namrole",
+    "lat": -3.8377899371827398,
+    "lng": 126.73425882890845
+  },
+  {
+    "code": "81.71",
+    "nama": "KOTA AMBON",
+    "ibukota": "Ambon",
+    "lat": -3.6943237268737126,
+    "lng": 128.1813033560866
+  },
+  {
+    "code": "81.72",
+    "nama": "KOTA TUAL",
+    "ibukota": "Tual",
+    "lat": -5.6346805376740114,
+    "lng": 132.75172074301332
+  },
+  {
+    "code": "82.01",
+    "nama": "KABUPATEN HALMAHERA BARAT",
+    "ibukota": "Jailolo",
+    "lat": 1.0804684023803615,
+    "lng": 127.48015504022084
+  },
+  {
+    "code": "82.02",
+    "nama": "KABUPATEN HALMAHERA TENGAH",
+    "ibukota": "Weda",
+    "lat": 0.3304236239764005,
+    "lng": 127.87025115227507
+  },
+  {
+    "code": "82.03",
+    "nama": "KABUPATEN HALMAHERA UTARA",
+    "ibukota": "Tobelo",
+    "lat": 1.728187436226181,
+    "lng": 127.99219712155028
+  },
+  {
+    "code": "82.04",
+    "nama": "KABUPATEN HALMAHERA SELATAN",
+    "ibukota": "Labuha",
+    "lat": -0.6454745703649585,
+    "lng": 127.50498392309089
+  },
+  {
+    "code": "82.05",
+    "nama": "KABUPATEN KEPULAUAN SULA",
+    "ibukota": "Sanana",
+    "lat": -2.0069779241586523,
+    "lng": 125.96414541579409
+  },
+  {
+    "code": "82.06",
+    "nama": "KABUPATEN HALMAHERA TIMUR",
+    "ibukota": "Maba",
+    "lat": 0.6774434668568071,
+    "lng": 128.2840838248518
+  },
+  {
+    "code": "82.07",
+    "nama": "KABUPATEN PULAU MOROTAI",
+    "ibukota": "Daruba",
+    "lat": 2.0132967093802083,
+    "lng": 128.2837176160731
+  },
+  {
+    "code": "82.08",
+    "nama": "KABUPATEN PULAU TALIABU",
+    "ibukota": "Bobong",
+    "lat": -1.9474435273583983,
+    "lng": 124.3872161387243
+  },
+  {
+    "code": "82.71",
+    "nama": "KOTA TERNATE",
+    "ibukota": "Ternate",
+    "lat": 0.7857513986405484,
+    "lng": 127.38784601086685
+  },
+  {
+    "code": "82.72",
+    "nama": "KOTA TIDORE KEPULAUAN",
+    "ibukota": "Tidore Kepulauan",
+    "lat": 0.671565379994557,
+    "lng": 127.44672305015295
+  },
+  {
+    "code": "91.03",
+    "nama": "KABUPATEN JAYAPURA",
+    "ibukota": "Sentani",
+    "lat": -2.5498717752817006,
+    "lng": 140.47710271224273
+  },
+  {
+    "code": "91.05",
+    "nama": "KABUPATEN KEPULAUAN YAPEN",
+    "ibukota": "Serui",
+    "lat": -1.874066803353508,
+    "lng": 136.23707760338652
+  },
+  {
+    "code": "91.06",
+    "nama": "KABUPATEN BIAK NUMFOR",
+    "ibukota": "Biak",
+    "lat": -1.170708606082667,
+    "lng": 136.0901928711222
+  },
+  {
+    "code": "91.10",
+    "nama": "KABUPATEN SARMI",
+    "ibukota": "Sarmi",
+    "lat": -1.8685726776038396,
+    "lng": 138.74422616800342
+  },
+  {
+    "code": "91.11",
+    "nama": "KABUPATEN KEEROM",
+    "ibukota": "Waris",
+    "lat": -2.9087252628071565,
+    "lng": 140.77334129532647
+  },
+  {
+    "code": "91.15",
+    "nama": "KABUPATEN WAROPEN",
+    "ibukota": "Botawa",
+    "lat": -2.2408409305863604,
+    "lng": 136.3794501810602
+  },
+  {
+    "code": "91.19",
+    "nama": "KABUPATEN SUPIORI",
+    "ibukota": "Sorendiweri",
+    "lat": -0.730681951344063,
+    "lng": 135.7326415849256
+  },
+  {
+    "code": "91.20",
+    "nama": "KABUPATEN MAMBERAMO RAYA",
+    "ibukota": "Burmeso",
+    "lat": -2.3708064074858095,
+    "lng": 138.04986837362105
+  },
+  {
+    "code": "91.71",
+    "nama": "KOTA JAYAPURA",
+    "ibukota": "Jayapura",
+    "lat": -2.5626261642155557,
+    "lng": 140.69263309579875
+  },
+  {
+    "code": "92.02",
+    "nama": "KABUPATEN MANOKWARI",
+    "ibukota": "Manokwari",
+    "lat": -0.8908143771517435,
+    "lng": 134.04012022193126
+  },
+  {
+    "code": "92.03",
+    "nama": "KABUPATEN FAK FAK",
+    "ibukota": "Fakfak",
+    "lat": -2.928858303144004,
+    "lng": 132.29363471143284
+  },
+  {
+    "code": "92.06",
+    "nama": "KABUPATEN TELUK BINTUNI",
+    "ibukota": "Bintuni",
+    "lat": -2.0349716122196853,
+    "lng": 133.73180639786548
+  },
+  {
+    "code": "92.07",
+    "nama": "KABUPATEN TELUK WONDAMA",
+    "ibukota": "Rasiei",
+    "lat": -2.8276928485593285,
+    "lng": 134.53572347142966
+  },
+  {
+    "code": "92.08",
+    "nama": "KABUPATEN KAIMANA",
+    "ibukota": "Kaimana",
+    "lat": -3.6396913935577087,
+    "lng": 133.74006737885003
+  },
+  {
+    "code": "92.11",
+    "nama": "KABUPATEN MANOKWARI SELATAN",
+    "ibukota": "Ransiki",
+    "lat": -1.5063952702108039,
+    "lng": 134.16864333913085
+  },
+  {
+    "code": "92.12",
+    "nama": "KABUPATEN PEGUNUNGAN ARFAK",
+    "ibukota": "Anggi",
+    "lat": -1.3250472221470158,
+    "lng": 133.9165696939254
+  },
+  {
+    "code": "93.01",
+    "nama": "KABUPATEN MERAUKE",
+    "ibukota": "Merauke",
+    "lat": -8.508696154665504,
+    "lng": 140.40967635178788
+  },
+  {
+    "code": "93.02",
+    "nama": "KABUPATEN BOVEN DIGOEL",
+    "ibukota": "Tanah Merah",
+    "lat": -6.100403916696958,
+    "lng": 140.32061122283034
+  },
+  {
+    "code": "93.03",
+    "nama": "KABUPATEN MAPPI",
+    "ibukota": "Kepi",
+    "lat": -6.5281463061129115,
+    "lng": 139.3192523694171
+  },
+  {
+    "code": "93.04",
+    "nama": "KABUPATEN ASMAT",
+    "ibukota": "Agats",
+    "lat": -5.5409474839359305,
+    "lng": 138.13682960832256
+  },
+  {
+    "code": "94.01",
+    "nama": "KABUPATEN NABIRE",
+    "ibukota": "Nabire",
+    "lat": -3.363365864105701,
+    "lng": 135.50389107766932
+  },
+  {
+    "code": "94.02",
+    "nama": "KABUPATEN PUNCAK JAYA",
+    "ibukota": "Mulia",
+    "lat": -3.716207542016092,
+    "lng": 137.98781735692376
+  },
+  {
+    "code": "94.03",
+    "nama": "KABUPATEN PANIAI",
+    "ibukota": "Enarotali",
+    "lat": -3.941435318407964,
+    "lng": 136.4216307854296
+  },
+  {
+    "code": "94.04",
+    "nama": "KABUPATEN MIMIKA",
+    "ibukota": "Timika",
+    "lat": -4.4558567246897995,
+    "lng": 136.85372895723708
+  },
+  {
+    "code": "94.05",
+    "nama": "KABUPATEN PUNCAK",
+    "ibukota": "Ilaga",
+    "lat": -3.971608513617806,
+    "lng": 137.64179825141554
+  },
+  {
+    "code": "94.06",
+    "nama": "KABUPATEN DOGIYAI",
+    "ibukota": "Kigamani",
+    "lat": -4.004608084689695,
+    "lng": 136.0377620012195
+  },
+  {
+    "code": "94.07",
+    "nama": "KABUPATEN INTAN JAYA",
+    "ibukota": "Sugapa",
+    "lat": -3.7405289181387547,
+    "lng": 137.04395179418287
+  },
+  {
+    "code": "94.08",
+    "nama": "KABUPATEN DEIYAI",
+    "ibukota": "Tigi",
+    "lat": -4.032249309755539,
+    "lng": 136.29899153745475
+  },
+  {
+    "code": "95.01",
+    "nama": "KABUPATEN JAYAWIJAYA",
+    "ibukota": "Wamena",
+    "lat": -4.099306801793126,
+    "lng": 138.94314903715775
+  },
+  {
+    "code": "95.02",
+    "nama": "KABUPATEN PEGUNUNGAN BINTANG",
+    "ibukota": "Oksibil",
+    "lat": -4.890902753435135,
+    "lng": 140.6399248830013
+  },
+  {
+    "code": "95.03",
+    "nama": "KABUPATEN YAHUKIMO",
+    "ibukota": "Sumohai",
+    "lat": -4.886949804165835,
+    "lng": 139.52051776219918
+  },
+  {
+    "code": "95.04",
+    "nama": "KABUPATEN TOLIKARA",
+    "ibukota": "Karubaga",
+    "lat": -3.682250900207365,
+    "lng": 138.4734846330228
+  },
+  {
+    "code": "95.05",
+    "nama": "KABUPATEN MAMBERAMO TENGAH",
+    "ibukota": "Kobakma",
+    "lat": -3.671617193020148,
+    "lng": 139.06076334013963
+  },
+  {
+    "code": "95.06",
+    "nama": "KABUPATEN YALIMO",
+    "ibukota": "Elelim",
+    "lat": -3.7788529007356377,
+    "lng": 139.38315671497205
+  },
+  {
+    "code": "95.07",
+    "nama": "KABUPATEN LANNY JAYA",
+    "ibukota": "Tiom",
+    "lat": -3.923598745963506,
+    "lng": 138.4495844424401
+  },
+  {
+    "code": "95.08",
+    "nama": "KABUPATEN NDUGA",
+    "ibukota": "Kenyam",
+    "lat": -4.406940530605307,
+    "lng": 138.23935476923037
+  },
+  {
+    "code": "96.01",
+    "nama": "KABUPATEN SORONG",
+    "ibukota": "Aimas",
+    "lat": -0.9881558893864777,
+    "lng": 131.36621325742883
+  },
+  {
+    "code": "96.02",
+    "nama": "KABUPATEN SORONG SELATAN",
+    "ibukota": "Teminabuan",
+    "lat": -1.4752482751322984,
+    "lng": 132.08562214178235
+  },
+  {
+    "code": "96.03",
+    "nama": "KABUPATEN RAJA AMPAT",
+    "ibukota": "Waisai",
+    "lat": -0.41850625897138194,
+    "lng": 130.82879113180778
+  },
+  {
+    "code": "96.04",
+    "nama": "KABUPATEN TAMBRAUW",
+    "ibukota": "Fef",
+    "lat": -0.4973012250548381,
+    "lng": 132.08809753102656
+  },
+  {
+    "code": "96.05",
+    "nama": "KABUPATEN MAYBRAT",
+    "ibukota": "Kumurkek",
+    "lat": -1.257254042993835,
+    "lng": 132.49862338124385
+  },
+  {
+    "code": "96.71",
+    "nama": "KOTA SORONG",
+    "ibukota": "Sorong",
+    "lat": -0.881124482673792,
+    "lng": 131.28763959924163
+  }
+]

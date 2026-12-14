@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CASNMap Kemenkes — Peta Interaktif Formasi CPNS Tenaga Medis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header Row 1 -->
+    <header class="topbar">
+      <div class="topbar-row1">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+              <path d="M12 6v6M9 9h6"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">CASNMap <span class="brand-accent">Kemenkes</span></span>
+            <span class="brand-badge">Tenaga Medis</span>
+          </div>
+        </div>
+
+        <div class="geo-controls">
+          <div class="location-search-wrap">
+            <svg class="input-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input id="locationSearch" type="text" placeholder="Cari kab/kota (Bandung, Makassar, Kupang...)" autocomplete="off" />
+            <button id="clearLocationBtn" class="clear-mini hidden" title="Hapus lokasi" aria-label="Hapus lokasi">×</button>
+            <div id="locationDropdown" class="autocomplete-dropdown hidden"></div>
+          </div>
+
+          <button id="gpsBtn" class="btn btn-soft" title="Gunakan lokasi GPS saat ini">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+            </svg>
+            <span>Dekat Saya</span>
+          </button>
+
+          <select id="radiusSelect" class="select-control" title="Radius pencarian dari pin/lokasi">
+            <option value="0">Semua Wilayah</option>
+            <option value="10">Radius 10 km</option>
+            <option value="25">Radius 25 km</option>
+            <option value="50">Radius 50 km</option>
+            <option value="100">Radius 100 km</option>
+            <option value="250">Radius 250 km</option>
+          </select>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="analyticsBtn" class="btn btn-outline" title="Buka dashboard grafik analitik">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>
+            </svg>
+            <span class="hide-sm">Analitik</span>
+          </button>
+
+          <button id="compareBtn" class="btn btn-outline" title="Bandingkan formasi terpilih">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="18" rx="1"/>
+            </svg>
+            <span class="hide-sm">Bandingkan</span>
+            <span id="compareCountBadge" class="pill-count hidden">0</span>
+          </button>
+
+          <button id="bookmarkFilterBtn" class="btn btn-outline" title="Lihat formasi tersimpan">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+            </svg>
+            <span class="hide-sm">Tersimpan</span>
+            <span id="bookmarkCountBadge" class="pill-count">0</span>
+          </button>
+
+          <div class="status-pill" title="Sumber: casn.kemkes.go.id/KebutuhanTeknis.rpd">
+            <span class="status-dot"></span>
+            <span id="globalCountBadge">8.560 formasi</span>
+          </div>
+
+          <button id="themeToggleBtn" class="btn btn-icon" title="Ganti tema Terang / Gelap" aria-label="Ganti tema">
+            <svg id="themeIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg id="themeIconSun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Row 2 -->
+      <div class="filter-bar">
+        <div class="keyword-wrap">
+          <svg class="input-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input id="keywordInput" type="text" placeholder="Cari jabatan, spesialisasi, RS, puskesmas..." />
+        </div>
+
+        <div class="fasyankes-pills" role="group" aria-label="Filter jenis fasyankes">
+          <button class="pill-btn active" data-jenis="ALL">Semua</button>
+          <button class="pill-btn pill-puskesmas" data-jenis="PUSKESMAS">Puskesmas</button>
+          <button class="pill-btn pill-rsud" data-jenis="RSUD / RS DAERAH">RSUD</button>
+          <button class="pill-btn pill-rsup" data-jenis="RSUP / RS VERTIKAL">RSUP</button>
+        </div>
+
+        <select id="provSelect" class="select-control" aria-label="Filter Provinsi">
+          <option value="">Semua Provinsi (38)</option>
+        </select>
+
+        <select id="jenjangSelect" class="select-control" aria-label="Filter Jenjang">
+          <option value="">Semua Jenjang</option>
+        </select>
+
+        <select id="spesialisasiSelect" class="select-control select-wide" aria-label="Filter Spesialisasi">
+          <option value="">Semua Spesialisasi / Jabatan</option>
+        </select>
+
+        <select id="pendidikanSelect" class="select-control select-wide" aria-label="Filter Pendidikan">
+          <option value="">Semua Pendidikan</option>
+        </select>
+
+        <button id="exportCsvBtn" class="btn btn-outline" title="Unduh hasil filter saat ini sebagai CSV">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>CSV</span>
+        </button>
+
+        <button id="resetFiltersBtn" class="btn btn-danger-soft hidden">Reset</button>
+      </div>
+
+      <!-- Active filter chips -->
+      <div id="activeChipsBar" class="chips-bar hidden"></div>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main class="workspace">
+      <!-- Left Sidebar -->
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-summary">
+            <strong id="filteredCount">0</strong> formasi · <strong id="filteredQuota">0</strong> kuota
+          </div>
+          <div class="sidebar-controls">
+            <select id="sortSelect" class="select-compact" aria-label="Urutkan">
+              <option value="quota_desc">Kuota Terbanyak</option>
+              <option value="jabatan_asc">Jabatan A–Z</option>
+              <option value="prov_asc">Provinsi A–Z</option>
+              <option value="distance_asc" id="sortDistOpt" disabled>Terdekat</option>
+            </select>
+            <div class="view-toggle" role="group" aria-label="Mode tampilan daftar">
+              <button id="viewCardBtn" class="vt-btn active" title="Tampilan Kartu">Kartu</button>
+              <button id="viewTableBtn" class="vt-btn" title="Tampilan Tabel">Tabel</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="cardsContainer" class="cards-list"></div>
+
+        <div class="sidebar-pagination">
+          <button id="prevPageBtn" class="btn btn-outline btn-sm">← Sebelumnya</button>
+          <span id="pageInfo" class="page-info">Hal 1 / 1</span>
+          <button id="nextPageBtn" class="btn btn-outline btn-sm">Berikutnya →</button>
+        </div>
+      </aside>
+
+      <!-- Right Map Stage -->
+      <section class="map-stage">
+        <div id="map"></div>
+
+        <!-- Top-left map actions -->
+        <div class="map-ctrl-tl">
+          <button id="dropPinBtn" class="map-pill-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+            </svg>
+            <span id="dropPinLabel">Atur Pin di Peta</span>
+          </button>
+          <button id="resetViewBtn" class="map-pill-btn" title="Kembali ke tampilan seluruh Indonesia">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>
+            </svg>
+            <span>Indonesia</span>
+          </button>
+          <div class="basemap-switcher" role="group" aria-label="Pilih basemap">
+            <button class="bm-btn active" data-basemap="light" title="OpenStreetMap">Peta</button>
+            <button class="bm-btn" data-basemap="dark" title="Esri Dark Gray">Gelap</button>
+            <button class="bm-btn" data-basemap="satellite" title="Esri World Imagery (Satelit)">Satelit</button>
+          </div>
+        </div>
+
+        <!-- Top-right 3-mode switcher + BIG boundary toggle -->
+        <div class="map-ctrl-tr">
+          <div class="map-mode-switcher" role="group" aria-label="Mode visualisasi peta">
+            <button class="mode-btn active" data-mode="cluster">Klaster Kab/Kota</button>
+            <button class="mode-btn" data-mode="heatmap">Heatmap</button>
+            <button class="mode-btn" data-mode="choropleth">Choropleth Provinsi</button>
+          </div>
+          <button id="bigBoundaryBtn" class="map-pill-btn active" title="Tampilkan / sembunyikan batas Kab/Kota resmi BIG">
+            <span>Batas Kab (BIG)</span>
+          </button>
+        </div>
+
+        <!-- Hover tooltip for choropleth -->
+        <div id="mapHoverTooltip" class="map-hover-tooltip hidden"></div>
+
+        <!-- Bottom-left dynamic legend -->
+        <div id="mapLegend" class="map-legend">
+          <div class="legend-header">
+            <span id="legendTitle">Jenis Fasyankes</span>
+            <button id="toggleLegendBtn" class="legend-toggle" title="Sembunyikan/tampilkan legenda">−</button>
+          </div>
+          <div id="legendBody" class="legend-body"></div>
+        </div>
+
+        <!-- Mobile toggle button -->
+        <button id="mobileToggleListBtn" class="mobile-list-fab">Lihat Daftar (<span id="mobileFabCount">0</span>)</button>
+      </section>
+    </main>
+
+    <!-- Thin clean footer (never overlaps sidebar!) -->
+    <footer class="app-footer">
+      <span>Data: <a href="https://casn.kemkes.go.id/KebutuhanTeknis.rpd" target="_blank" rel="noopener">SSCASN Kemenkes RI</a> (Tenaga Medis) · Referensi Wilayah: 38 Provinsi / 514 Kab-Kota</span>
+      <span id="precisionFooterInfo">Presisi: 1.105 Titik RS · 7.455 Area Kab/Kota</span>
+    </footer>
+  </div>
+
+  <!-- Slide-Over Formation Detail Drawer -->
+  <div id="drawerBackdrop" class="backdrop hidden"></div>
+  <aside id="detailDrawer" class="detail-drawer hidden" aria-label="Detail Formasi">
+    <div class="drawer-header">
+      <div>
+        <div id="drawerBadges" class="badge-row"></div>
+        <h2 id="drawerTitle" class="drawer-title"></h2>
+        <p id="drawerSubtitle" class="drawer-subtitle"></p>
+      </div>
+      <button id="closeDrawerBtn" class="btn btn-icon" aria-label="Tutup detail">×</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <a id="drawerGmapsLink" class="btn btn-primary" target="_blank" rel="noopener">Buka Rute Google Maps</a>
+      <button id="drawerBookmarkBtn" class="btn btn-outline">Simpan</button>
+      <button id="drawerCompareBtn" class="btn btn-outline">Bandingkan</button>
+    </div>
+  </aside>
+
+  <!-- Analytics Modal -->
+  <div id="analyticsModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Dashboard Analitik">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <h3>Dashboard Analitik Formasi Kemenkes</h3>
+          <p id="analyticsSubtitle" class="muted">Menghitung dari hasil filter aktif</p>
+        </div>
+        <button class="btn btn-icon modal-close" data-close="analyticsModal" aria-label="Tutup">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="kpi-grid">
+          <div class="kpi-card"><span class="kpi-label">Total Baris Formasi</span><strong id="kpiFormations">0</strong></div>
+          <div class="kpi-card"><span class="kpi-label">Total Alokasi Kuota</span><strong id="kpiQuota">0</strong></div>
+          <div class="kpi-card"><span class="kpi-label">Kabupaten / Kota</span><strong id="kpiKab">0</strong></div>
+          <div class="kpi-card"><span class="kpi-label">Provinsi Tercakup</span><strong id="kpiProv">0</strong></div>
+        </div>
+        <div class="charts-grid">
+          <div class="chart-box">
+            <h4>Top 10 Provinsi (Total Kuota)</h4>
+            <div class="chart-canvas-wrap"><canvas id="chartTopProv"></canvas></div>
+          </div>
+          <div class="chart-box">
+            <h4>Komposisi Jenis Fasyankes (Kuota)</h4>
+            <div class="chart-canvas-wrap"><canvas id="chartFasyankes"></canvas></div>
+          </div>
+          <div class="chart-box chart-box-wide">
+            <h4>Top 10 Jabatan / Spesialisasi (Total Kuota)</h4>
+            <div class="chart-canvas-wrap"><canvas id="chartTopJabatan"></canvas></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table Modal -->
+  <div id="tableModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Tampilan Tabel">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <h3>Tabel Formasi (<span id="tableModalCount">0</span> baris)</h3>
+          <p class="muted">Menampilkan hingga 500 baris teratas sesuai urutan &amp; filter aktif. Gunakan tombol CSV untuk mengunduh seluruh hasil filter.</p>
+        </div>
+        <div class="modal-header-actions">
+          <button id="tableExportBtn" class="btn btn-primary btn-sm">Unduh CSV Lengkap</button>
+          <button class="btn btn-icon modal-close" data-close="tableModal" aria-label="Tutup">×</button>
+        </div>
+      </div>
+      <div class="modal-body table-modal-body">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Jenjang</th>
+              <th>Spesialisasi / Jabatan</th>
+              <th>Kuota</th>
+              <th>Jenis</th>
+              <th>Unit Penempatan</th>
+              <th>Kab/Kota</th>
+              <th>Provinsi</th>
+              <th>Pendidikan</th>
+            </tr>
+          </thead>
+          <tbody id="tableModalBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compareModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Bandingkan Formasi">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <h3>Bandingkan Formasi (Maks. 4)</h3>
+          <p class="muted">Bandingkan kuota, penempatan, fasyankes, pendidikan, dan jarak berdampingan.</p>
+        </div>
+        <div class="modal-header-actions">
+          <button id="clearCompareBtn" class="btn btn-danger-soft btn-sm">Kosongkan</button>
+          <button class="btn btn-icon modal-close" data-close="compareModal" aria-label="Tutup">×</button>
+        </div>
+      </div>
+      <div id="compareBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+    <p>Memuat 8.560 formasi CPNS Kemenkes &amp; peta 38 provinsi...</p>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
